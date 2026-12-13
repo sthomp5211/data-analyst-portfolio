@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data analysis portfolio · Shaleia Thompson</title>
+<style>
+  :root { color-scheme: light; font: 16px/1.55 system-ui, sans-serif; color: #163347; background: #f1f5f7; }
+  body { margin: 0; }
+  main { max-width: 1050px; margin: auto; padding: clamp(24px, 6vw, 76px) clamp(18px, 4vw, 48px); }
+  header { max-width: 720px; margin-bottom: 36px; }
+  h1 { font-size: clamp(2.5rem, 7vw, 4.3rem); line-height: 1.01; letter-spacing: -.065em; margin: 0 0 16px; }
+  header p { color: #3f5b6a; font-size: 1.12rem; }
+  article { display: grid; grid-template-columns: 1fr 1.04fr; gap: 24px; align-items: center; margin-bottom: 22px; padding: clamp(16px, 3vw, 30px); background: #fff; border: 1px solid #cad9e0; border-radius: 16px; }
+  h2 { font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.16; margin: 0; }
+  img { display: block; width: 100%; height: auto; border-radius: 8px; }
+  a { color: #104d83; text-underline-offset: .2em; font-weight: 650; }
+  a + a { margin-left: 12px; }
+  footer { color: #466171; padding: 12px 0; }
+  @media (max-width: 700px) { article { grid-template-columns: 1fr; gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Data analysis portfolio</h1>
+    <p>Shaleia Thompson, M.S. · Policy research, program evaluation, and reporting</p>
+  </header>
+  <article>
+    <div><h2>Who pays out of pocket for medical care?</h2>
+      <p>A two-part survey model examines spending by insurance and income. The policy brief explains the hypothesis test, the findings, and how sensitive the dollar estimates are to model choices.</p>
+      <a href="assets/healthcare-policy-brief.pdf">Read the brief</a>
+      <a href="assets/meps-adjusted.csv">See estimates</a>
+    </div>
+    <img src="assets/meps-adjusted-spending.png" alt="Adjusted spending and 95% confidence intervals by income and insurance">
+  </article>
+  <article>
+    <div><h2>Where should a Dallas County pilot start?</h2>
+      <p>91 tracts met both USDA food-access thresholds. The half-mile urban threshold added 159. The map shows where the shortlist changes.</p>
+      <a href="assets/food-access-map.html">Explore the map</a>
+      <a href="assets/food-access-dallas.csv">Get tract data</a>
+    </div>
+    <img src="assets/food-access-map.png" alt="Dallas County census tracts grouped by USDA food-access threshold">
+  </article>
+  <article>
+    <div><h2>How have Medicaid and CHIP trends changed?</h2>
+      <p>Compare enrollment, agency applications, and eligibility determinations in Texas, Florida, California, and New York.</p>
+      <a href="assets/medicaid-dashboard.html">Explore the dashboard</a>
+      <a href="assets/medicaid-quality.json">Read quality checks</a>
+    </div>
+    <img src="assets/medicaid-dashboard.png" alt="Monthly state enrollment relative to January 2023">
+  </article>
+  <footer>Public datasets from AHRQ, USDA, the U.S. Census Bureau, and CMS.</footer>
+</main>
+</body>
+</html>

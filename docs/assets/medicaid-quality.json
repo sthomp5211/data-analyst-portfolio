@@ -1,0 +1,12 @@
+{
+  "source_records_in_scope": 348,
+  "reporting_rows": 176,
+  "state_month_coverage": 176,
+  "null_counts": {
+    "applications": 0,
+    "determinations": 0,
+    "enrollment": 0
+  },
+  "nonfinal_rows": 4,
+  "reconciled_all_rows": true
+}

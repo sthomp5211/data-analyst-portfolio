@@ -1,0 +1,530 @@
+tract,urban,population_2010,flag_one_mile,flag_half_mile,low_income,poverty_percent,screen
+48113000100,1.0,4009.0,0.0,0.0,0.0,5.6,Neither threshold
+48113000201,1.0,2875.0,0.0,0.0,0.0,2.8,Neither threshold
+48113000202,1.0,3409.0,0.0,0.0,0.0,5.0,Neither threshold
+48113000300,1.0,4080.0,0.0,0.0,0.0,7.8,Neither threshold
+48113000401,1.0,4830.0,0.0,1.0,1.0,31.5,Flagged at half-mile only
+48113000404,1.0,3451.0,0.0,0.0,0.0,11.2,Neither threshold
+48113000405,1.0,2710.0,0.0,0.0,1.0,26.1,Neither threshold
+48113000406,1.0,7200.0,1.0,1.0,1.0,15.5,Flagged at both thresholds
+48113000500,1.0,5537.0,0.0,0.0,0.0,7.8,Neither threshold
+48113000601,1.0,5987.0,0.0,1.0,1.0,14.2,Flagged at half-mile only
+48113000603,1.0,3465.0,0.0,0.0,0.0,6.3,Neither threshold
+48113000605,1.0,2145.0,0.0,0.0,0.0,5.7,Neither threshold
+48113000606,1.0,3035.0,0.0,0.0,0.0,3.1,Neither threshold
+48113000701,1.0,4048.0,0.0,0.0,0.0,6.4,Neither threshold
+48113000702,1.0,2758.0,0.0,0.0,0.0,4.3,Neither threshold
+48113000800,1.0,6355.0,0.0,0.0,1.0,19.5,Neither threshold
+48113000900,1.0,4743.0,0.0,0.0,1.0,22.8,Neither threshold
+48113001001,1.0,1602.0,0.0,0.0,0.0,3.2,Neither threshold
+48113001002,1.0,2204.0,0.0,0.0,0.0,6.7,Neither threshold
+48113001101,1.0,3358.0,0.0,0.0,0.0,9.1,Neither threshold
+48113001102,1.0,2284.0,0.0,0.0,0.0,4.0,Neither threshold
+48113001202,1.0,3133.0,0.0,0.0,0.0,10.0,Neither threshold
+48113001203,1.0,1477.0,0.0,0.0,0.0,15.0,Neither threshold
+48113001204,1.0,2572.0,0.0,1.0,1.0,20.6,Flagged at half-mile only
+48113001301,1.0,2605.0,0.0,0.0,0.0,16.2,Neither threshold
+48113001302,1.0,2828.0,0.0,0.0,1.0,26.7,Neither threshold
+48113001400,1.0,3756.0,0.0,0.0,1.0,19.9,Neither threshold
+48113001502,1.0,3328.0,0.0,0.0,1.0,28.4,Neither threshold
+48113001503,1.0,3111.0,0.0,0.0,1.0,46.1,Neither threshold
+48113001504,1.0,2463.0,0.0,0.0,1.0,37.4,Neither threshold
+48113001600,1.0,3696.0,0.0,1.0,1.0,28.0,Flagged at half-mile only
+48113001701,1.0,75.0,0.0,0.0,0.0,12.4,Neither threshold
+48113001703,1.0,3164.0,0.0,0.0,0.0,9.6,Neither threshold
+48113001704,1.0,1394.0,0.0,0.0,0.0,6.1,Neither threshold
+48113001800,1.0,3575.0,0.0,0.0,0.0,7.3,Neither threshold
+48113001900,1.0,4135.0,0.0,0.0,0.0,9.5,Neither threshold
+48113002000,1.0,5741.0,0.0,1.0,1.0,23.7,Flagged at half-mile only
+48113002100,1.0,1195.0,0.0,0.0,0.0,16.3,Neither threshold
+48113002200,1.0,2279.0,0.0,1.0,1.0,24.4,Flagged at half-mile only
+48113002400,1.0,3727.0,0.0,1.0,1.0,25.3,Flagged at half-mile only
+48113002500,1.0,5308.0,1.0,1.0,1.0,37.2,Flagged at both thresholds
+48113002701,1.0,3033.0,1.0,1.0,1.0,40.2,Flagged at both thresholds
+48113002702,1.0,1559.0,0.0,1.0,1.0,25.2,Flagged at half-mile only
+48113003101,1.0,2474.0,0.0,0.0,0.0,13.6,Neither threshold
+48113003400,1.0,1146.0,1.0,1.0,1.0,26.5,Flagged at both thresholds
+48113003700,1.0,3048.0,0.0,1.0,1.0,37.2,Flagged at half-mile only
+48113003800,1.0,1956.0,1.0,1.0,1.0,31.6,Flagged at both thresholds
+48113003901,1.0,1724.0,1.0,1.0,1.0,49.7,Flagged at both thresholds
+48113003902,1.0,1860.0,1.0,1.0,1.0,22.7,Flagged at both thresholds
+48113004000,1.0,1082.0,1.0,1.0,1.0,28.3,Flagged at both thresholds
+48113004100,1.0,1155.0,0.0,1.0,1.0,41.8,Flagged at half-mile only
+48113004201,1.0,3970.0,0.0,1.0,1.0,18.1,Flagged at half-mile only
+48113004202,1.0,2237.0,0.0,0.0,0.0,10.3,Neither threshold
+48113004300,1.0,2375.0,0.0,1.0,1.0,13.8,Flagged at half-mile only
+48113004400,1.0,3107.0,0.0,0.0,0.0,9.1,Neither threshold
+48113004500,1.0,6008.0,0.0,0.0,1.0,20.3,Neither threshold
+48113004600,1.0,1709.0,0.0,0.0,0.0,13.7,Neither threshold
+48113004700,1.0,3723.0,0.0,0.0,1.0,28.4,Neither threshold
+48113004800,1.0,3205.0,0.0,1.0,1.0,27.8,Flagged at half-mile only
+48113004900,1.0,3849.0,1.0,1.0,1.0,42.6,Flagged at both thresholds
+48113005000,1.0,4322.0,0.0,1.0,1.0,14.9,Flagged at half-mile only
+48113005100,1.0,2878.0,0.0,1.0,1.0,17.7,Flagged at half-mile only
+48113005200,1.0,4713.0,0.0,0.0,1.0,13.6,Neither threshold
+48113005300,1.0,7085.0,0.0,1.0,1.0,21.0,Flagged at half-mile only
+48113005400,1.0,5297.0,0.0,1.0,1.0,17.4,Flagged at half-mile only
+48113005500,1.0,3505.0,0.0,1.0,1.0,29.5,Flagged at half-mile only
+48113005600,1.0,6638.0,0.0,1.0,1.0,33.1,Flagged at half-mile only
+48113005700,1.0,4400.0,0.0,1.0,1.0,38.6,Flagged at half-mile only
+48113005901,1.0,5051.0,1.0,1.0,1.0,25.5,Flagged at both thresholds
+48113005902,1.0,4101.0,1.0,1.0,1.0,38.3,Flagged at both thresholds
+48113006001,1.0,4061.0,0.0,0.0,1.0,33.0,Neither threshold
+48113006002,1.0,5859.0,0.0,1.0,1.0,35.3,Flagged at half-mile only
+48113006100,1.0,4263.0,0.0,0.0,1.0,30.4,Neither threshold
+48113006200,1.0,5940.0,0.0,1.0,1.0,31.1,Flagged at half-mile only
+48113006301,1.0,5879.0,0.0,1.0,1.0,6.5,Flagged at half-mile only
+48113006302,1.0,4428.0,0.0,1.0,1.0,17.6,Flagged at half-mile only
+48113006401,1.0,2570.0,0.0,1.0,1.0,27.9,Flagged at half-mile only
+48113006402,1.0,5328.0,0.0,0.0,1.0,26.9,Neither threshold
+48113006501,1.0,6248.0,0.0,1.0,1.0,14.2,Flagged at half-mile only
+48113006502,1.0,3752.0,0.0,1.0,1.0,11.7,Flagged at half-mile only
+48113006700,1.0,7486.0,0.0,1.0,1.0,26.1,Flagged at half-mile only
+48113006800,1.0,4974.0,0.0,0.0,1.0,24.6,Neither threshold
+48113006900,1.0,3456.0,0.0,1.0,1.0,42.6,Flagged at half-mile only
+48113007101,1.0,1854.0,0.0,0.0,0.0,10.9,Neither threshold
+48113007102,1.0,5919.0,0.0,1.0,1.0,12.2,Flagged at half-mile only
+48113007201,1.0,8211.0,0.0,1.0,1.0,20.5,Flagged at half-mile only
+48113007202,1.0,7581.0,0.0,0.0,1.0,31.5,Neither threshold
+48113007301,1.0,1957.0,0.0,0.0,0.0,2.9,Neither threshold
+48113007302,1.0,4138.0,0.0,0.0,0.0,5.1,Neither threshold
+48113007601,1.0,1901.0,0.0,0.0,0.0,2.5,Neither threshold
+48113007604,1.0,3261.0,0.0,0.0,0.0,0.5,Neither threshold
+48113007605,1.0,1839.0,0.0,0.0,0.0,3.7,Neither threshold
+48113007700,1.0,5140.0,0.0,0.0,0.0,5.4,Neither threshold
+48113007801,1.0,2088.0,0.0,0.0,0.0,7.5,Neither threshold
+48113007804,1.0,5005.0,1.0,1.0,1.0,13.4,Flagged at both thresholds
+48113007805,1.0,3261.0,0.0,0.0,0.0,13.5,Neither threshold
+48113007809,1.0,2269.0,0.0,0.0,0.0,15.1,Neither threshold
+48113007810,1.0,3953.0,0.0,0.0,0.0,16.4,Neither threshold
+48113007811,1.0,4738.0,0.0,1.0,1.0,14.7,Flagged at half-mile only
+48113007812,1.0,2909.0,0.0,0.0,0.0,1.9,Neither threshold
+48113007815,1.0,4606.0,0.0,0.0,1.0,41.0,Neither threshold
+48113007818,1.0,6019.0,0.0,0.0,1.0,29.6,Neither threshold
+48113007819,1.0,2022.0,0.0,0.0,1.0,22.0,Neither threshold
+48113007820,1.0,5738.0,0.0,0.0,1.0,37.8,Neither threshold
+48113007821,1.0,4446.0,0.0,0.0,1.0,29.7,Neither threshold
+48113007822,1.0,1085.0,0.0,0.0,0.0,12.6,Neither threshold
+48113007823,1.0,1413.0,0.0,1.0,1.0,31.3,Flagged at half-mile only
+48113007824,1.0,1665.0,0.0,0.0,0.0,1.7,Neither threshold
+48113007825,1.0,5429.0,0.0,0.0,0.0,11.8,Neither threshold
+48113007826,1.0,350.0,0.0,0.0,0.0,6.2,Neither threshold
+48113007827,1.0,2363.0,0.0,1.0,1.0,17.9,Flagged at half-mile only
+48113007902,1.0,5081.0,0.0,0.0,0.0,6.9,Neither threshold
+48113007903,1.0,1786.0,0.0,0.0,0.0,7.2,Neither threshold
+48113007906,1.0,2469.0,0.0,0.0,0.0,1.8,Neither threshold
+48113007909,1.0,2049.0,0.0,0.0,0.0,19.3,Neither threshold
+48113007910,1.0,3202.0,0.0,0.0,0.0,18.3,Neither threshold
+48113007911,1.0,3136.0,0.0,0.0,0.0,9.9,Neither threshold
+48113007912,1.0,1818.0,0.0,0.0,0.0,8.1,Neither threshold
+48113007913,1.0,1860.0,0.0,0.0,0.0,7.6,Neither threshold
+48113007914,1.0,2363.0,0.0,0.0,1.0,22.4,Neither threshold
+48113008000,1.0,6525.0,0.0,0.0,0.0,2.0,Neither threshold
+48113008100,1.0,6265.0,0.0,0.0,0.0,4.5,Neither threshold
+48113008200,1.0,3933.0,0.0,0.0,0.0,8.0,Neither threshold
+48113008400,1.0,9859.0,1.0,1.0,1.0,18.1,Flagged at both thresholds
+48113008500,1.0,4933.0,1.0,1.0,1.0,27.2,Flagged at both thresholds
+48113008603,1.0,1237.0,1.0,1.0,1.0,42.7,Flagged at both thresholds
+48113008604,1.0,3077.0,1.0,1.0,1.0,52.5,Flagged at both thresholds
+48113008701,1.0,4470.0,1.0,1.0,1.0,39.6,Flagged at both thresholds
+48113008703,1.0,2583.0,0.0,1.0,1.0,42.4,Flagged at half-mile only
+48113008704,1.0,3407.0,0.0,1.0,1.0,37.3,Flagged at half-mile only
+48113008705,1.0,1382.0,0.0,1.0,1.0,17.9,Flagged at half-mile only
+48113008801,1.0,2424.0,0.0,1.0,1.0,19.4,Flagged at half-mile only
+48113008802,1.0,5206.0,1.0,1.0,1.0,38.6,Flagged at both thresholds
+48113008900,1.0,2713.0,1.0,1.0,1.0,36.0,Flagged at both thresholds
+48113009000,1.0,7979.0,1.0,1.0,1.0,30.9,Flagged at both thresholds
+48113009101,1.0,5684.0,0.0,1.0,1.0,26.8,Flagged at half-mile only
+48113009103,1.0,3543.0,0.0,1.0,1.0,31.0,Flagged at half-mile only
+48113009104,1.0,3424.0,0.0,1.0,1.0,21.5,Flagged at half-mile only
+48113009105,1.0,4186.0,0.0,0.0,1.0,25.1,Neither threshold
+48113009201,1.0,6448.0,0.0,1.0,1.0,29.1,Flagged at half-mile only
+48113009202,1.0,6059.0,0.0,1.0,1.0,26.5,Flagged at half-mile only
+48113009301,1.0,4975.0,0.0,1.0,1.0,20.2,Flagged at half-mile only
+48113009303,1.0,4039.0,1.0,1.0,1.0,22.4,Flagged at both thresholds
+48113009304,1.0,5812.0,1.0,1.0,1.0,54.8,Flagged at both thresholds
+48113009401,1.0,3670.0,0.0,0.0,0.0,10.0,Neither threshold
+48113009402,1.0,2382.0,0.0,0.0,0.0,5.8,Neither threshold
+48113009500,1.0,2247.0,0.0,0.0,0.0,3.3,Neither threshold
+48113009603,1.0,4624.0,0.0,0.0,0.0,1.7,Neither threshold
+48113009604,1.0,4807.0,0.0,0.0,0.0,6.2,Neither threshold
+48113009605,1.0,3377.0,0.0,0.0,1.0,3.5,Neither threshold
+48113009607,1.0,3458.0,0.0,0.0,0.0,3.5,Neither threshold
+48113009608,1.0,4922.0,0.0,0.0,0.0,3.1,Neither threshold
+48113009609,1.0,2880.0,0.0,0.0,0.0,1.5,Neither threshold
+48113009610,1.0,5068.0,0.0,1.0,1.0,30.4,Flagged at half-mile only
+48113009611,1.0,3481.0,0.0,1.0,1.0,9.7,Flagged at half-mile only
+48113009701,1.0,4634.0,0.0,0.0,0.0,11.4,Neither threshold
+48113009702,1.0,3060.0,0.0,0.0,0.0,5.1,Neither threshold
+48113009802,1.0,6144.0,0.0,0.0,1.0,10.5,Neither threshold
+48113009803,1.0,2402.0,0.0,1.0,1.0,11.5,Flagged at half-mile only
+48113009804,1.0,7418.0,0.0,1.0,1.0,28.7,Flagged at half-mile only
+48113009900,1.0,2537.0,1.0,1.0,1.0,11.3,Flagged at both thresholds
+48113010000,1.0,11780.0,1.0,1.0,1.0,20.5,Flagged at both thresholds
+48113010101,1.0,4549.0,0.0,1.0,1.0,31.1,Flagged at half-mile only
+48113010102,1.0,3178.0,0.0,1.0,1.0,20.4,Flagged at half-mile only
+48113010500,1.0,2798.0,1.0,1.0,1.0,24.5,Flagged at both thresholds
+48113010601,1.0,5729.0,1.0,1.0,1.0,15.6,Flagged at both thresholds
+48113010602,1.0,3010.0,1.0,1.0,1.0,39.9,Flagged at both thresholds
+48113010701,1.0,4694.0,0.0,1.0,1.0,29.8,Flagged at half-mile only
+48113010703,1.0,3046.0,1.0,1.0,1.0,26.7,Flagged at both thresholds
+48113010704,1.0,5378.0,0.0,1.0,1.0,36.6,Flagged at half-mile only
+48113010801,1.0,9363.0,0.0,1.0,1.0,26.6,Flagged at half-mile only
+48113010803,1.0,6610.0,0.0,0.0,0.0,15.8,Neither threshold
+48113010804,1.0,4442.0,1.0,1.0,1.0,39.2,Flagged at both thresholds
+48113010805,1.0,5706.0,0.0,1.0,1.0,18.6,Flagged at half-mile only
+48113010902,1.0,6211.0,0.0,1.0,1.0,33.3,Flagged at half-mile only
+48113010903,1.0,3213.0,1.0,1.0,1.0,23.1,Flagged at both thresholds
+48113010904,1.0,3281.0,1.0,1.0,1.0,41.1,Flagged at both thresholds
+48113011001,1.0,6484.0,1.0,1.0,1.0,26.8,Flagged at both thresholds
+48113011002,1.0,3213.0,0.0,1.0,1.0,28.5,Flagged at half-mile only
+48113011101,1.0,3998.0,0.0,1.0,1.0,16.5,Flagged at half-mile only
+48113011103,1.0,3917.0,0.0,1.0,1.0,30.5,Flagged at half-mile only
+48113011104,1.0,3625.0,0.0,1.0,1.0,38.8,Flagged at half-mile only
+48113011105,1.0,4140.0,1.0,1.0,1.0,30.1,Flagged at both thresholds
+48113011200,1.0,6288.0,1.0,1.0,1.0,25.6,Flagged at both thresholds
+48113011300,1.0,5088.0,1.0,1.0,1.0,24.0,Flagged at both thresholds
+48113011401,1.0,4847.0,0.0,1.0,1.0,46.1,Flagged at half-mile only
+48113011500,1.0,3185.0,1.0,1.0,1.0,34.2,Flagged at both thresholds
+48113011601,1.0,4773.0,1.0,1.0,1.0,33.5,Flagged at both thresholds
+48113011602,1.0,6221.0,1.0,1.0,1.0,12.5,Flagged at both thresholds
+48113011701,1.0,6153.0,0.0,1.0,1.0,29.1,Flagged at half-mile only
+48113011702,1.0,5366.0,1.0,1.0,1.0,38.4,Flagged at both thresholds
+48113011800,1.0,9352.0,0.0,1.0,1.0,30.3,Flagged at half-mile only
+48113011900,1.0,9442.0,0.0,1.0,1.0,26.5,Flagged at half-mile only
+48113012000,1.0,7184.0,1.0,1.0,1.0,24.2,Flagged at both thresholds
+48113012100,1.0,5731.0,1.0,1.0,1.0,28.5,Flagged at both thresholds
+48113012204,1.0,5784.0,0.0,1.0,1.0,22.0,Flagged at half-mile only
+48113012206,1.0,4605.0,1.0,1.0,1.0,21.9,Flagged at both thresholds
+48113012207,1.0,7336.0,0.0,1.0,1.0,25.0,Flagged at half-mile only
+48113012208,1.0,2766.0,0.0,1.0,1.0,37.3,Flagged at half-mile only
+48113012209,1.0,2984.0,0.0,0.0,0.0,15.1,Neither threshold
+48113012210,1.0,4060.0,1.0,1.0,1.0,28.1,Flagged at both thresholds
+48113012211,1.0,3961.0,0.0,1.0,1.0,21.0,Flagged at half-mile only
+48113012301,1.0,4374.0,1.0,1.0,1.0,19.9,Flagged at both thresholds
+48113012302,1.0,6950.0,1.0,1.0,1.0,32.8,Flagged at both thresholds
+48113012400,1.0,5221.0,1.0,1.0,1.0,8.1,Flagged at both thresholds
+48113012500,1.0,7824.0,0.0,1.0,1.0,19.7,Flagged at half-mile only
+48113012601,1.0,5734.0,0.0,1.0,1.0,13.9,Flagged at half-mile only
+48113012603,1.0,1947.0,0.0,0.0,0.0,8.3,Neither threshold
+48113012604,1.0,5348.0,0.0,1.0,1.0,19.4,Flagged at half-mile only
+48113012701,1.0,6128.0,0.0,1.0,1.0,27.3,Flagged at half-mile only
+48113012702,1.0,2969.0,0.0,1.0,1.0,18.7,Flagged at half-mile only
+48113012800,1.0,7169.0,0.0,0.0,0.0,12.4,Neither threshold
+48113012900,1.0,4324.0,0.0,0.0,0.0,8.3,Neither threshold
+48113013004,1.0,6069.0,0.0,0.0,0.0,5.8,Neither threshold
+48113013005,1.0,3339.0,0.0,0.0,0.0,2.4,Neither threshold
+48113013007,1.0,3408.0,0.0,0.0,0.0,12.9,Neither threshold
+48113013008,1.0,3630.0,0.0,0.0,0.0,15.1,Neither threshold
+48113013009,1.0,4824.0,0.0,0.0,0.0,15.3,Neither threshold
+48113013010,1.0,4388.0,1.0,1.0,1.0,22.4,Flagged at both thresholds
+48113013011,1.0,4794.0,1.0,1.0,1.0,30.8,Flagged at both thresholds
+48113013101,1.0,2827.0,0.0,0.0,0.0,3.9,Neither threshold
+48113013102,1.0,1660.0,0.0,0.0,0.0,2.4,Neither threshold
+48113013104,1.0,887.0,0.0,0.0,0.0,2.9,Neither threshold
+48113013105,1.0,6073.0,0.0,0.0,1.0,15.7,Neither threshold
+48113013200,1.0,6206.0,0.0,0.0,0.0,7.5,Neither threshold
+48113013300,1.0,1987.0,0.0,0.0,0.0,3.3,Neither threshold
+48113013400,1.0,1938.0,0.0,0.0,0.0,1.5,Neither threshold
+48113013500,1.0,2459.0,0.0,0.0,0.0,1.8,Neither threshold
+48113013605,1.0,5296.0,0.0,0.0,0.0,5.5,Neither threshold
+48113013606,1.0,5304.0,0.0,0.0,0.0,11.5,Neither threshold
+48113013607,1.0,3370.0,0.0,0.0,0.0,5.6,Neither threshold
+48113013608,1.0,2535.0,0.0,0.0,0.0,3.6,Neither threshold
+48113013609,1.0,3643.0,0.0,1.0,1.0,23.1,Flagged at half-mile only
+48113013610,1.0,4339.0,0.0,0.0,0.0,9.9,Neither threshold
+48113013611,1.0,2605.0,0.0,0.0,0.0,2.6,Neither threshold
+48113013615,1.0,5230.0,0.0,1.0,1.0,23.4,Flagged at half-mile only
+48113013616,1.0,5611.0,0.0,0.0,0.0,7.3,Neither threshold
+48113013617,1.0,2724.0,0.0,0.0,0.0,7.2,Neither threshold
+48113013618,1.0,2265.0,0.0,0.0,0.0,6.2,Neither threshold
+48113013619,1.0,4872.0,0.0,0.0,0.0,3.4,Neither threshold
+48113013620,1.0,4029.0,0.0,1.0,1.0,4.5,Flagged at half-mile only
+48113013621,1.0,3801.0,0.0,0.0,0.0,5.8,Neither threshold
+48113013622,1.0,2781.0,0.0,1.0,1.0,8.9,Flagged at half-mile only
+48113013623,1.0,6270.0,0.0,1.0,1.0,14.9,Flagged at half-mile only
+48113013624,1.0,3222.0,0.0,0.0,0.0,3.5,Neither threshold
+48113013625,1.0,2625.0,0.0,1.0,1.0,22.2,Flagged at half-mile only
+48113013626,1.0,2619.0,0.0,0.0,0.0,8.3,Neither threshold
+48113013711,1.0,2867.0,0.0,0.0,1.0,18.9,Neither threshold
+48113013712,1.0,2311.0,0.0,0.0,0.0,10.3,Neither threshold
+48113013713,1.0,1874.0,0.0,1.0,1.0,24.2,Flagged at half-mile only
+48113013714,1.0,6058.0,0.0,1.0,1.0,16.4,Flagged at half-mile only
+48113013715,1.0,2372.0,0.0,0.0,0.0,6.3,Neither threshold
+48113013716,1.0,4452.0,0.0,1.0,1.0,10.5,Flagged at half-mile only
+48113013717,1.0,2755.0,0.0,1.0,1.0,26.8,Flagged at half-mile only
+48113013718,1.0,4650.0,0.0,1.0,1.0,11.9,Flagged at half-mile only
+48113013719,1.0,3568.0,0.0,0.0,0.0,8.7,Neither threshold
+48113013720,1.0,5430.0,0.0,0.0,0.0,11.5,Neither threshold
+48113013721,1.0,5892.0,0.0,0.0,0.0,3.4,Neither threshold
+48113013722,1.0,3633.0,0.0,0.0,0.0,10.4,Neither threshold
+48113013725,1.0,3615.0,0.0,1.0,1.0,23.8,Flagged at half-mile only
+48113013726,1.0,2673.0,0.0,0.0,0.0,16.4,Neither threshold
+48113013727,1.0,3235.0,0.0,0.0,0.0,7.3,Neither threshold
+48113013803,1.0,5657.0,0.0,0.0,0.0,4.5,Neither threshold
+48113013804,1.0,3169.0,0.0,0.0,0.0,5.4,Neither threshold
+48113013805,1.0,2357.0,0.0,0.0,0.0,11.3,Neither threshold
+48113013806,1.0,2515.0,0.0,0.0,0.0,5.2,Neither threshold
+48113013901,1.0,3298.0,0.0,1.0,1.0,18.2,Flagged at half-mile only
+48113013902,1.0,4184.0,0.0,0.0,0.0,3.4,Neither threshold
+48113014001,1.0,3705.0,0.0,0.0,0.0,5.2,Neither threshold
+48113014002,1.0,209.0,0.0,0.0,0.0,0.0,Neither threshold
+48113014103,1.0,3015.0,0.0,1.0,1.0,21.9,Flagged at half-mile only
+48113014113,1.0,4670.0,0.0,0.0,1.0,12.0,Neither threshold
+48113014114,1.0,3117.0,0.0,0.0,1.0,20.7,Neither threshold
+48113014115,1.0,6571.0,0.0,1.0,1.0,8.1,Flagged at half-mile only
+48113014116,1.0,4542.0,0.0,1.0,1.0,17.6,Flagged at half-mile only
+48113014119,1.0,4145.0,0.0,0.0,0.0,4.5,Neither threshold
+48113014120,1.0,5037.0,0.0,0.0,0.0,3.1,Neither threshold
+48113014121,1.0,5162.0,0.0,0.0,0.0,4.5,Neither threshold
+48113014123,1.0,5870.0,0.0,0.0,0.0,0.1,Neither threshold
+48113014124,1.0,4133.0,0.0,0.0,0.0,2.5,Neither threshold
+48113014126,1.0,5761.0,0.0,0.0,0.0,4.5,Neither threshold
+48113014127,1.0,8315.0,0.0,0.0,0.0,4.9,Neither threshold
+48113014128,1.0,3511.0,0.0,0.0,0.0,6.4,Neither threshold
+48113014129,1.0,4561.0,0.0,0.0,0.0,1.4,Neither threshold
+48113014130,1.0,4090.0,0.0,0.0,0.0,6.2,Neither threshold
+48113014131,1.0,3811.0,0.0,0.0,0.0,8.6,Neither threshold
+48113014132,1.0,2169.0,0.0,0.0,0.0,16.4,Neither threshold
+48113014133,1.0,3909.0,1.0,1.0,1.0,14.8,Flagged at both thresholds
+48113014134,1.0,4065.0,0.0,0.0,0.0,2.5,Neither threshold
+48113014135,1.0,4451.0,0.0,0.0,0.0,7.2,Neither threshold
+48113014136,1.0,5418.0,0.0,0.0,0.0,9.2,Neither threshold
+48113014137,1.0,2626.0,0.0,0.0,0.0,2.7,Neither threshold
+48113014138,1.0,3574.0,0.0,0.0,0.0,2.2,Neither threshold
+48113014203,1.0,3118.0,0.0,0.0,0.0,5.0,Neither threshold
+48113014204,1.0,2275.0,1.0,1.0,1.0,37.8,Flagged at both thresholds
+48113014205,1.0,1619.0,0.0,0.0,0.0,8.0,Neither threshold
+48113014206,1.0,3877.0,0.0,0.0,0.0,6.9,Neither threshold
+48113014302,1.0,6671.0,0.0,1.0,1.0,11.0,Flagged at half-mile only
+48113014306,1.0,5462.0,0.0,1.0,1.0,19.1,Flagged at half-mile only
+48113014307,1.0,3911.0,0.0,0.0,0.0,5.1,Neither threshold
+48113014308,1.0,4136.0,0.0,0.0,1.0,31.6,Neither threshold
+48113014309,1.0,4385.0,0.0,0.0,1.0,28.3,Neither threshold
+48113014310,1.0,4472.0,0.0,1.0,1.0,15.0,Flagged at half-mile only
+48113014311,1.0,5017.0,0.0,0.0,0.0,6.6,Neither threshold
+48113014312,1.0,5423.0,0.0,0.0,0.0,7.1,Neither threshold
+48113014403,1.0,3909.0,1.0,1.0,1.0,14.9,Flagged at both thresholds
+48113014405,1.0,3695.0,0.0,1.0,1.0,17.7,Flagged at half-mile only
+48113014406,1.0,4617.0,0.0,1.0,1.0,20.1,Flagged at half-mile only
+48113014407,1.0,4881.0,0.0,1.0,1.0,14.4,Flagged at half-mile only
+48113014408,1.0,4137.0,1.0,1.0,1.0,17.3,Flagged at both thresholds
+48113014501,1.0,3169.0,0.0,0.0,0.0,6.1,Neither threshold
+48113014502,1.0,4932.0,0.0,1.0,1.0,18.9,Flagged at half-mile only
+48113014601,1.0,2595.0,0.0,1.0,1.0,16.7,Flagged at half-mile only
+48113014602,1.0,4500.0,0.0,1.0,1.0,22.2,Flagged at half-mile only
+48113014603,1.0,1943.0,0.0,1.0,1.0,18.0,Flagged at half-mile only
+48113014701,1.0,4666.0,0.0,1.0,1.0,19.3,Flagged at half-mile only
+48113014702,1.0,3898.0,0.0,1.0,1.0,17.5,Flagged at half-mile only
+48113014703,1.0,1929.0,0.0,1.0,1.0,22.5,Flagged at half-mile only
+48113014901,1.0,1393.0,0.0,0.0,1.0,19.3,Neither threshold
+48113014902,1.0,2416.0,0.0,0.0,1.0,14.6,Neither threshold
+48113015000,1.0,7996.0,1.0,1.0,1.0,15.8,Flagged at both thresholds
+48113015100,1.0,6509.0,0.0,0.0,0.0,15.0,Neither threshold
+48113015202,1.0,3618.0,0.0,1.0,1.0,35.1,Flagged at half-mile only
+48113015204,1.0,7438.0,0.0,0.0,0.0,9.0,Neither threshold
+48113015205,1.0,4078.0,0.0,1.0,1.0,26.1,Flagged at half-mile only
+48113015206,1.0,3938.0,0.0,1.0,1.0,10.7,Flagged at half-mile only
+48113015303,1.0,2092.0,1.0,1.0,1.0,24.0,Flagged at both thresholds
+48113015304,1.0,3461.0,1.0,1.0,1.0,15.5,Flagged at both thresholds
+48113015305,1.0,4297.0,1.0,1.0,1.0,16.0,Flagged at both thresholds
+48113015306,1.0,5020.0,0.0,0.0,0.0,13.2,Neither threshold
+48113015401,1.0,6114.0,0.0,0.0,0.0,6.4,Neither threshold
+48113015403,1.0,3008.0,0.0,1.0,1.0,23.7,Flagged at half-mile only
+48113015404,1.0,4462.0,1.0,1.0,1.0,28.8,Flagged at both thresholds
+48113015500,1.0,3550.0,0.0,0.0,1.0,15.1,Neither threshold
+48113015600,1.0,5129.0,0.0,1.0,1.0,21.3,Flagged at half-mile only
+48113015700,1.0,2579.0,1.0,1.0,1.0,24.9,Flagged at both thresholds
+48113015800,1.0,2430.0,1.0,1.0,1.0,11.3,Flagged at both thresholds
+48113015900,1.0,3731.0,0.0,1.0,1.0,25.4,Flagged at half-mile only
+48113016001,1.0,4455.0,0.0,1.0,1.0,35.0,Flagged at half-mile only
+48113016002,1.0,2855.0,0.0,1.0,1.0,28.0,Flagged at half-mile only
+48113016100,1.0,3852.0,1.0,1.0,1.0,12.0,Flagged at both thresholds
+48113016201,1.0,4393.0,0.0,0.0,0.0,8.9,Neither threshold
+48113016202,1.0,7309.0,0.0,1.0,1.0,14.2,Flagged at half-mile only
+48113016301,1.0,5955.0,0.0,0.0,0.0,11.7,Neither threshold
+48113016302,1.0,2031.0,0.0,0.0,1.0,24.1,Neither threshold
+48113016401,1.0,9995.0,0.0,0.0,0.0,7.3,Neither threshold
+48113016406,1.0,4857.0,0.0,1.0,1.0,20.3,Flagged at half-mile only
+48113016407,1.0,6703.0,0.0,1.0,1.0,12.5,Flagged at half-mile only
+48113016408,1.0,7115.0,0.0,0.0,0.0,7.6,Neither threshold
+48113016409,1.0,3377.0,0.0,0.0,0.0,6.5,Neither threshold
+48113016410,1.0,4951.0,0.0,0.0,0.0,11.5,Neither threshold
+48113016411,1.0,8935.0,0.0,0.0,0.0,8.0,Neither threshold
+48113016412,1.0,4364.0,0.0,0.0,0.0,2.1,Neither threshold
+48113016413,1.0,6809.0,0.0,0.0,0.0,10.1,Neither threshold
+48113016502,1.0,6849.0,0.0,1.0,1.0,28.1,Flagged at half-mile only
+48113016509,1.0,5565.0,0.0,0.0,0.0,6.8,Neither threshold
+48113016510,1.0,11035.0,1.0,1.0,1.0,13.3,Flagged at both thresholds
+48113016511,1.0,4259.0,1.0,1.0,1.0,19.1,Flagged at both thresholds
+48113016513,1.0,5079.0,0.0,0.0,0.0,7.0,Neither threshold
+48113016514,1.0,7428.0,0.0,0.0,0.0,6.3,Neither threshold
+48113016516,1.0,5504.0,0.0,1.0,1.0,19.4,Flagged at half-mile only
+48113016517,1.0,4279.0,0.0,0.0,1.0,16.9,Neither threshold
+48113016518,1.0,4912.0,0.0,1.0,1.0,14.8,Flagged at half-mile only
+48113016519,1.0,2267.0,0.0,0.0,0.0,7.8,Neither threshold
+48113016520,1.0,6953.0,1.0,1.0,1.0,19.6,Flagged at both thresholds
+48113016521,0.0,5326.0,0.0,0.0,0.0,14.2,Neither threshold
+48113016522,0.0,3068.0,0.0,0.0,0.0,16.8,Neither threshold
+48113016523,1.0,4734.0,0.0,0.0,0.0,6.5,Neither threshold
+48113016605,1.0,6941.0,1.0,1.0,1.0,39.1,Flagged at both thresholds
+48113016606,1.0,7138.0,1.0,1.0,1.0,13.2,Flagged at both thresholds
+48113016607,1.0,3297.0,0.0,1.0,1.0,35.5,Flagged at half-mile only
+48113016610,1.0,4796.0,0.0,0.0,0.0,17.5,Neither threshold
+48113016611,1.0,6133.0,0.0,0.0,0.0,13.2,Neither threshold
+48113016612,1.0,12568.0,0.0,0.0,0.0,8.1,Neither threshold
+48113016615,1.0,3715.0,0.0,0.0,0.0,7.3,Neither threshold
+48113016616,1.0,5567.0,0.0,0.0,0.0,14.4,Neither threshold
+48113016617,1.0,4413.0,0.0,0.0,0.0,2.6,Neither threshold
+48113016618,1.0,4518.0,0.0,0.0,0.0,7.1,Neither threshold
+48113016619,1.0,3434.0,0.0,1.0,1.0,17.1,Flagged at half-mile only
+48113016620,1.0,5412.0,0.0,0.0,0.0,15.9,Neither threshold
+48113016621,1.0,5403.0,1.0,1.0,1.0,21.6,Flagged at both thresholds
+48113016622,1.0,3539.0,0.0,0.0,0.0,18.5,Neither threshold
+48113016623,1.0,5765.0,0.0,0.0,0.0,8.9,Neither threshold
+48113016624,1.0,3479.0,0.0,0.0,0.0,2.8,Neither threshold
+48113016625,1.0,8841.0,0.0,0.0,0.0,9.8,Neither threshold
+48113016626,1.0,4658.0,0.0,1.0,1.0,18.5,Flagged at half-mile only
+48113016701,1.0,6084.0,1.0,1.0,1.0,12.2,Flagged at both thresholds
+48113016703,1.0,9729.0,1.0,1.0,1.0,22.1,Flagged at both thresholds
+48113016704,1.0,4132.0,1.0,1.0,1.0,15.1,Flagged at both thresholds
+48113016705,1.0,6742.0,1.0,1.0,1.0,19.8,Flagged at both thresholds
+48113016802,0.0,3688.0,0.0,0.0,0.0,8.4,Neither threshold
+48113016803,1.0,5781.0,1.0,1.0,1.0,23.2,Flagged at both thresholds
+48113016804,1.0,7439.0,0.0,0.0,0.0,8.2,Neither threshold
+48113016902,0.0,5563.0,0.0,0.0,1.0,29.4,Neither threshold
+48113016903,1.0,5191.0,1.0,1.0,1.0,26.6,Flagged at both thresholds
+48113017001,0.0,9090.0,0.0,0.0,1.0,20.9,Neither threshold
+48113017003,0.0,9567.0,0.0,0.0,1.0,17.0,Neither threshold
+48113017004,1.0,8357.0,1.0,1.0,1.0,26.6,Flagged at both thresholds
+48113017101,1.0,5144.0,1.0,1.0,1.0,16.2,Flagged at both thresholds
+48113017102,0.0,4786.0,0.0,0.0,1.0,22.1,Neither threshold
+48113017201,1.0,5548.0,0.0,1.0,1.0,22.3,Flagged at half-mile only
+48113017202,1.0,8477.0,1.0,1.0,1.0,17.2,Flagged at both thresholds
+48113017301,1.0,6158.0,1.0,1.0,1.0,16.5,Flagged at both thresholds
+48113017303,1.0,7795.0,0.0,0.0,0.0,11.4,Neither threshold
+48113017304,1.0,9322.0,0.0,0.0,0.0,3.7,Neither threshold
+48113017305,1.0,9583.0,0.0,0.0,0.0,2.9,Neither threshold
+48113017306,1.0,7635.0,0.0,0.0,0.0,10.5,Neither threshold
+48113017400,1.0,5319.0,0.0,1.0,1.0,27.0,Flagged at half-mile only
+48113017500,1.0,3837.0,0.0,0.0,0.0,9.5,Neither threshold
+48113017602,1.0,4120.0,0.0,1.0,1.0,21.8,Flagged at half-mile only
+48113017604,1.0,3172.0,0.0,1.0,1.0,19.3,Flagged at half-mile only
+48113017605,1.0,3550.0,1.0,1.0,1.0,26.3,Flagged at both thresholds
+48113017606,1.0,4914.0,0.0,1.0,1.0,15.5,Flagged at half-mile only
+48113017702,1.0,7804.0,0.0,0.0,0.0,14.2,Neither threshold
+48113017703,1.0,4661.0,1.0,1.0,1.0,23.5,Flagged at both thresholds
+48113017704,1.0,6033.0,0.0,1.0,1.0,27.1,Flagged at half-mile only
+48113017804,1.0,5976.0,0.0,1.0,1.0,16.8,Flagged at half-mile only
+48113017805,1.0,5503.0,1.0,1.0,1.0,15.5,Flagged at both thresholds
+48113017806,1.0,4745.0,0.0,1.0,1.0,12.7,Flagged at half-mile only
+48113017807,1.0,5720.0,0.0,0.0,0.0,6.0,Neither threshold
+48113017808,1.0,4600.0,0.0,0.0,0.0,8.9,Neither threshold
+48113017811,1.0,4467.0,0.0,0.0,0.0,7.9,Neither threshold
+48113017812,1.0,2412.0,0.0,0.0,0.0,10.6,Neither threshold
+48113017813,1.0,6087.0,0.0,1.0,1.0,11.5,Flagged at half-mile only
+48113017814,1.0,5302.0,0.0,0.0,0.0,4.2,Neither threshold
+48113017900,1.0,5063.0,1.0,1.0,1.0,18.2,Flagged at both thresholds
+48113018001,1.0,6183.0,0.0,0.0,0.0,14.7,Neither threshold
+48113018002,1.0,3604.0,0.0,1.0,1.0,22.3,Flagged at half-mile only
+48113018104,0.0,6579.0,0.0,0.0,0.0,7.6,Neither threshold
+48113018105,1.0,6086.0,1.0,1.0,1.0,8.6,Flagged at both thresholds
+48113018110,1.0,4813.0,0.0,0.0,0.0,2.6,Neither threshold
+48113018111,1.0,6610.0,0.0,1.0,1.0,27.2,Flagged at half-mile only
+48113018118,1.0,7493.0,0.0,0.0,0.0,8.2,Neither threshold
+48113018120,1.0,4668.0,0.0,0.0,0.0,6.2,Neither threshold
+48113018121,1.0,5294.0,0.0,0.0,0.0,8.5,Neither threshold
+48113018122,1.0,13028.0,0.0,0.0,0.0,4.1,Neither threshold
+48113018123,1.0,8497.0,0.0,0.0,0.0,5.3,Neither threshold
+48113018124,1.0,17151.0,0.0,0.0,0.0,7.7,Neither threshold
+48113018126,1.0,6536.0,0.0,0.0,0.0,4.9,Neither threshold
+48113018127,1.0,3179.0,0.0,1.0,1.0,14.8,Flagged at half-mile only
+48113018128,1.0,5577.0,0.0,1.0,1.0,12.5,Flagged at half-mile only
+48113018129,1.0,4536.0,1.0,1.0,1.0,8.7,Flagged at both thresholds
+48113018130,1.0,4152.0,1.0,1.0,1.0,15.7,Flagged at both thresholds
+48113018132,1.0,5097.0,0.0,0.0,0.0,2.6,Neither threshold
+48113018133,1.0,3457.0,0.0,0.0,0.0,3.7,Neither threshold
+48113018134,1.0,5421.0,0.0,0.0,0.0,3.6,Neither threshold
+48113018135,1.0,3447.0,0.0,0.0,0.0,14.6,Neither threshold
+48113018136,1.0,7761.0,0.0,0.0,0.0,3.3,Neither threshold
+48113018137,1.0,4031.0,0.0,0.0,0.0,6.6,Neither threshold
+48113018138,1.0,4076.0,1.0,1.0,1.0,17.3,Flagged at both thresholds
+48113018139,1.0,7096.0,0.0,0.0,0.0,5.9,Neither threshold
+48113018140,1.0,5377.0,0.0,0.0,0.0,2.7,Neither threshold
+48113018141,1.0,3830.0,1.0,1.0,1.0,22.4,Flagged at both thresholds
+48113018142,1.0,3287.0,0.0,0.0,0.0,7.6,Neither threshold
+48113018203,1.0,6463.0,0.0,0.0,0.0,2.5,Neither threshold
+48113018204,1.0,4712.0,0.0,1.0,1.0,14.1,Flagged at half-mile only
+48113018205,1.0,4564.0,1.0,1.0,1.0,14.5,Flagged at both thresholds
+48113018206,1.0,4683.0,0.0,1.0,1.0,35.7,Flagged at half-mile only
+48113018300,1.0,7232.0,0.0,1.0,1.0,20.7,Flagged at half-mile only
+48113018401,1.0,4731.0,0.0,0.0,1.0,24.3,Neither threshold
+48113018402,1.0,3993.0,0.0,0.0,0.0,14.0,Neither threshold
+48113018403,1.0,920.0,0.0,0.0,1.0,14.5,Neither threshold
+48113018501,1.0,3709.0,0.0,1.0,1.0,28.7,Flagged at half-mile only
+48113018503,1.0,4833.0,0.0,1.0,1.0,33.5,Flagged at half-mile only
+48113018505,1.0,3190.0,0.0,0.0,1.0,31.0,Neither threshold
+48113018506,1.0,3265.0,0.0,1.0,1.0,27.6,Flagged at half-mile only
+48113018600,1.0,3531.0,0.0,1.0,1.0,16.2,Flagged at half-mile only
+48113018700,1.0,6523.0,0.0,1.0,1.0,23.7,Flagged at half-mile only
+48113018801,1.0,4301.0,0.0,1.0,1.0,21.0,Flagged at half-mile only
+48113018802,1.0,835.0,0.0,1.0,1.0,18.8,Flagged at half-mile only
+48113018900,1.0,6155.0,0.0,1.0,1.0,17.3,Flagged at half-mile only
+48113019004,1.0,6611.0,0.0,1.0,1.0,10.1,Flagged at half-mile only
+48113019013,1.0,5510.0,0.0,0.0,1.0,35.4,Neither threshold
+48113019014,1.0,6971.0,0.0,1.0,1.0,27.8,Flagged at half-mile only
+48113019016,1.0,3062.0,0.0,1.0,1.0,24.0,Flagged at half-mile only
+48113019018,1.0,5013.0,0.0,1.0,1.0,21.1,Flagged at half-mile only
+48113019019,1.0,6608.0,0.0,1.0,1.0,33.3,Flagged at half-mile only
+48113019020,1.0,5046.0,0.0,0.0,0.0,17.3,Neither threshold
+48113019021,1.0,7050.0,1.0,1.0,1.0,7.1,Flagged at both thresholds
+48113019023,1.0,4826.0,0.0,0.0,0.0,1.0,Neither threshold
+48113019024,1.0,4118.0,0.0,0.0,0.0,6.0,Neither threshold
+48113019025,1.0,4967.0,0.0,0.0,0.0,7.2,Neither threshold
+48113019026,1.0,5406.0,0.0,0.0,0.0,17.7,Neither threshold
+48113019027,1.0,4950.0,0.0,0.0,0.0,12.1,Neither threshold
+48113019028,1.0,3690.0,0.0,1.0,1.0,10.2,Flagged at half-mile only
+48113019029,1.0,5905.0,0.0,1.0,1.0,16.3,Flagged at half-mile only
+48113019031,1.0,6186.0,0.0,0.0,0.0,5.6,Neither threshold
+48113019032,1.0,4178.0,0.0,1.0,1.0,12.3,Flagged at half-mile only
+48113019033,1.0,4565.0,0.0,1.0,1.0,26.8,Flagged at half-mile only
+48113019034,1.0,3975.0,0.0,1.0,1.0,20.6,Flagged at half-mile only
+48113019035,1.0,4235.0,0.0,1.0,1.0,36.2,Flagged at half-mile only
+48113019036,1.0,2792.0,0.0,0.0,0.0,0.4,Neither threshold
+48113019037,1.0,3491.0,0.0,0.0,0.0,6.0,Neither threshold
+48113019038,1.0,1015.0,0.0,0.0,0.0,7.1,Neither threshold
+48113019039,1.0,6562.0,0.0,0.0,0.0,5.4,Neither threshold
+48113019040,1.0,5951.0,0.0,0.0,0.0,15.0,Neither threshold
+48113019041,1.0,2910.0,0.0,0.0,0.0,1.4,Neither threshold
+48113019042,1.0,4527.0,0.0,0.0,0.0,3.7,Neither threshold
+48113019043,1.0,7728.0,0.0,0.0,0.0,5.8,Neither threshold
+48113019100,1.0,4865.0,0.0,0.0,0.0,13.2,Neither threshold
+48113019202,1.0,4475.0,0.0,1.0,1.0,24.2,Flagged at half-mile only
+48113019203,1.0,3617.0,0.0,0.0,0.0,6.1,Neither threshold
+48113019204,1.0,8224.0,0.0,0.0,0.0,13.4,Neither threshold
+48113019205,1.0,3257.0,0.0,0.0,0.0,2.2,Neither threshold
+48113019206,1.0,5448.0,0.0,1.0,1.0,24.0,Flagged at half-mile only
+48113019208,1.0,5504.0,0.0,1.0,1.0,19.1,Flagged at half-mile only
+48113019210,1.0,3944.0,0.0,0.0,0.0,3.8,Neither threshold
+48113019211,1.0,5146.0,0.0,0.0,0.0,6.4,Neither threshold
+48113019212,1.0,3697.0,0.0,1.0,1.0,39.7,Flagged at half-mile only
+48113019213,1.0,3247.0,0.0,0.0,1.0,47.0,Neither threshold
+48113019301,1.0,2942.0,0.0,0.0,0.0,2.0,Neither threshold
+48113019302,1.0,5215.0,0.0,0.0,0.0,10.8,Neither threshold
+48113019400,1.0,3965.0,0.0,0.0,0.0,6.4,Neither threshold
+48113019501,1.0,6569.0,0.0,0.0,0.0,1.5,Neither threshold
+48113019502,1.0,4346.0,0.0,0.0,0.0,3.9,Neither threshold
+48113019600,1.0,2265.0,0.0,0.0,0.0,0.5,Neither threshold
+48113019700,1.0,2047.0,0.0,0.0,0.0,5.4,Neither threshold
+48113019800,1.0,4252.0,0.0,0.0,0.0,2.6,Neither threshold
+48113019900,1.0,4269.0,0.0,1.0,1.0,12.7,Flagged at half-mile only
+48113020000,1.0,4262.0,0.0,0.0,0.0,0.1,Neither threshold
+48113020100,1.0,2318.0,1.0,1.0,1.0,20.0,Flagged at both thresholds
+48113020200,1.0,3678.0,1.0,1.0,1.0,34.2,Flagged at both thresholds
+48113020300,1.0,2568.0,0.0,1.0,1.0,34.3,Flagged at half-mile only
+48113020400,1.0,5518.0,1.0,1.0,1.0,32.2,Flagged at both thresholds
+48113020500,1.0,4820.0,1.0,1.0,1.0,53.7,Flagged at both thresholds
+48113020600,1.0,2462.0,0.0,0.0,0.0,1.7,Neither threshold
+48113020700,1.0,5022.0,0.0,0.0,0.0,8.4,Neither threshold
+48113980000,,,,,,,No atlas record
+48113980100,1.0,10.0,0.0,0.0,0.0,0.0,Neither threshold

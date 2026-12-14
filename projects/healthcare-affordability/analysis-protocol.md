@@ -6,7 +6,7 @@ How does annual out-of-pocket medical spending differ by insurance coverage and 
 
 | Concept | Source | Treatment |
 |---|---|---|
-| Adult age | AGE23X | Age at year end. Use 18–34, 35–49, 50–64 and 65+ for adjustment. |
+| Adult age | AGE23X | Age at year end. Use 18 to 34, 35 to 49, 50 to 64, and 65 or older for adjustment. |
 | Coverage | INSCOV23 | Any private, public only, and uninsured. Annual classifications can obscure transitions. |
 | Income | POVCAT23 | Group the source bands into below 200%, 200% to below 400%, and at least 400% of the poverty threshold. |
 | Spending | TOTSLF23 | Include genuine zeros and retain dollars in the primary model. |

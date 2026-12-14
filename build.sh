@@ -21,5 +21,6 @@ download 'https://download.medicaid.gov/data/pi-dataset-november-2026-release.cs
 (cd "$raw_dir" && shasum -a 256 -c ../../sources.sha256)
 "$python_bin" projects/healthcare-affordability/extract.py "$raw_dir/meps.zip" "$raw_dir/meps-selected.csv"
 Rscript projects/healthcare-affordability/model.R "$raw_dir/meps-selected.csv" "$output_dir"
+Rscript projects/healthcare-affordability/plot.R "$output_dir/meps-adjusted.csv" "$output_dir/meps-adjusted-spending.png"
 "$python_bin" projects/texas-food-access/build.py "$raw_dir/food.zip" "$raw_dir/tracts.zip" "$output_dir"
 "$python_bin" projects/medicaid-trends/build.py "$raw_dir/cms.csv" "$output_dir"

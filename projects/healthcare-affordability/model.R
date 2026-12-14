@@ -121,27 +121,6 @@ stats <- data.frame(raw_records = nrow(raw), positive_weight_records = nrow(base
 write.csv(stats, file.path(out, "meps-sample.csv"), row.names = FALSE)
 writeLines(capture.output(sessionInfo()), file.path(out, "meps-environment.txt"))
 
-png(file.path(out, "meps-adjusted-spending.png"), width = 1150, height = 760, res = 125)
-par(mar = c(5, 17, 4.4, 1.5), col.axis = "#334454", col.lab = "#263648",
-    family = "sans", bty = "n")
-pos <- rev(seq_len(n)) + rep(c(1.5, 0.75, 0), each = 3)
-palette <- c("#285799", "#a25319", "#247156")
-plot(adjusted$spending, pos, type = "n", xaxt = "n", yaxt = "n", ylab = "",
-     xlab = "Adjusted annual out-of-pocket medical spending per adult",
-     xlim = c(0, max(adjusted$spending_high) * 1.07), ylim = c(min(pos)-.7, max(pos)+.7))
-axis(2, at = pos, labels = paste(adjusted$income, adjusted$insurance, sep = " | "),
-     las = 1, tick = FALSE, cex.axis = .79)
-ticks <- pretty(c(0, max(adjusted$spending_high)))
-axis(1, at = ticks, labels = paste0("$", format(ticks, big.mark = ",", trim = TRUE)))
-abline(h = c(3.9, 7.7), col = "#d8e1e8", lty = "dashed")
-segments(adjusted$spending_low, pos, adjusted$spending_high, pos,
-         col = rep(palette, each = 3), lwd = 2)
-points(adjusted$spending, pos, pch = 19, col = rep(palette, each = 3), cex = 1.1)
-mtext("Out-of-pocket spending by insurance and income", side = 3, line = 2.5, adj = 0,
-      font = 2, cex = 1.15, col = "#17354a")
-mtext("2023 MEPS adults · income as % of poverty · 95% confidence intervals",
-      side = 3, line = 1.2, adj = 0, cex = .78)
-invisible(dev.off())
 print(stats)
 print(test)
 print(adjusted)

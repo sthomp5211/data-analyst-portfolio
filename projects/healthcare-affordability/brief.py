@@ -46,8 +46,8 @@ paragraph(f"Across {int(sample['analytic_adults']):,} adults in the 2023 MEPS su
 paragraph("Main finding", "Heading2")
 paragraph("The joint model test was inconclusive about whether the insurance association with any spending varied by income "
           f"(survey-adjusted Wald F({test['numerator_df']}, {test['denominator_df']}) = {float(test['F']):.2f}, "
-          f"p = {float(test['p_value']):.3f}). The dollar estimates and their uncertainty help explain what that result leaves open.")
-story.append(Image(str(assets / "meps-adjusted-spending.png"), width=474, height=313))
+          f"p = {float(test['p_value']):.3f}). Separately, public-only coverage had the lowest estimated dollar spending in all three income groups. Intervals were wide for uninsured adults at or above twice the poverty threshold.")
+story.append(Image(str(assets / "meps-adjusted-spending.png"), width=474, height=474 * 950 / 1480))
 paragraph("Adjusted estimates use the same adult age, sex and region distribution for each group. "
           "Bars are 95% confidence intervals. Amounts are 2023 dollars and exclude insurance premiums.", "Brief note")
 paragraph("Implication for policy reporting", "Heading2")
@@ -57,7 +57,7 @@ paragraph("Pair spending measures with direct measures of delayed or forgone car
 story.append(PageBreak())
 paragraph("METHODS AND INTERPRETATION", "Brief note")
 paragraph("How to read the estimates", "Brief title")
-paragraph("Example estimates for adults with family income below 200% of the poverty threshold", "Heading2")
+paragraph("Example estimates for adults with family income under twice the poverty threshold", "Heading2")
 table_data = [["Coverage", "Any spending", "Annual spending (95% CI)"]]
 for row in income_rows:
     table_data.append([row["insurance"], f"{float(row['probability']):.1%}",

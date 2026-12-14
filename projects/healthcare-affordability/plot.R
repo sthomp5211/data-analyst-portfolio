@@ -46,6 +46,8 @@ for (group in seq_along(income_labels)) {
        adj = 0, col = navy, font = ifelse(rows$insurance == "Public only", 2, 1), cex = 1.07)
   segments(rows$spending_low, interval_y, rows$spending_high, interval_y, col = tone, lwd = 2.5)
   points(rows$spending, interval_y, pch = 19, col = tone, cex = 1.15)
+  text(rows$spending, interval_y + .32, dollars(rows$spending),
+       col = tone, font = 2, cex = .89)
 }
 
 mtext("Adults with public coverage only had the lowest", side = 3, line = 4.22,
@@ -56,6 +58,6 @@ mtext("Across all three income groups in the 2023 Medical Expenditure Panel Surv
       line = 1.42, adj = 0, cex = 1.08, col = muted)
 mtext("Estimated annual medical spending per adult (2023 dollars)", side = 1, line = 1.75,
       cex = 1.07, col = navy)
-mtext("Dots show estimated averages. Longer lines mean more uncertainty (95% confidence intervals).", side = 1,
+mtext("Dollar labels show the estimates. Longer lines mean more uncertainty (95% confidence intervals).", side = 1,
       line = 3.22, adj = 0, cex = .98, col = muted)
 invisible(dev.off())

@@ -8,7 +8,7 @@ Three case studies using public data to answer a policy, program, or reporting q
 | [Dallas County food access](projects/texas-food-access/) | [Map preview](docs/assets/food-access-map.png) · [Evaluation protocol](projects/texas-food-access/evaluation-protocol.md) | Python, spatial joins, screening sensitivity, outcome and evaluation design |
 | [Medicaid and CHIP operations](projects/medicaid-trends/) | [Dashboard preview](docs/assets/medicaid-dashboard.png) · [Reporting protocol](projects/medicaid-trends/reporting-protocol.md) | SQL, revision rules, reconciliation, dashboard design, Power Query and DAX |
 
-The [portfolio landing page](docs/index.html) and interactive HTML outputs can be served locally without a GitHub account or Power BI license. To browse locally, run `python3 -m http.server 8000 --directory docs` and open `http://localhost:8000`. The map and dashboard load browser libraries from their public CDNs.
+The [live portfolio](https://sthomp5211.github.io/data-analyst-portfolio/) introduces each project’s question, findings, limitations, and recommended next step. The [landing page](docs/index.html) and interactive HTML outputs can be served locally without a GitHub account or Power BI license. To browse locally, run `python3 -m http.server 8000 --directory docs` and open `http://localhost:8000`. The map and dashboard load browser libraries from their public CDNs.
 
 ## Reproduce the analysis
 

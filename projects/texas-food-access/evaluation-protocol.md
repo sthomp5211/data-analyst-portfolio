@@ -2,7 +2,9 @@
 
 ## Decision and audience
 
-A food bank considering a mobile grocery stop or similar service needs to choose candidate areas and decide whether a small pilot merits expansion. The atlas screen gives site planners a starting list. In the 2019 atlas, 91 Dallas County tracts met both threshold definitions; another 159 met only the half-mile urban / ten-mile rural definition. Of 529 mapped tracts, 528 had an atlas match. These historical figures are useful for comparing rules. Confirm current store locations, transit, hours, accessibility, partner capacity, and resident priorities before selecting sites.
+A food bank deciding where to test a mobile grocery stop can start with visits to the 91 dark-blue Dallas County census tracts. In the 2019 USDA data, these areas combined low income with a substantial number or share of residents living over 1 mile from a large grocery store in urban areas, or over 10 miles in rural areas. Another 159 orange tracts qualify when the urban distance is reduced to half a mile. Review those where residents report grocery barriers or transit is limited. Of 529 mapped tracts, 528 had an atlas match.
+
+Use the map to organize site visits and conversations with residents. Before choosing a stop, check current stores and prices, walking and transit routes, operating hours, accessibility, and whether a partner can host the service reliably. Grocery trips today depend on conditions the historical distances leave open.
 
 ## Proposed pilot and measurement
 

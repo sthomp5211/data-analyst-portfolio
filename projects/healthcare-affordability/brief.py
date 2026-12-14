@@ -43,13 +43,12 @@ paragraph(f"Across {int(sample['analytic_adults']):,} adults in the 2023 MEPS su
           f"{float(sample['zero_spending_share']):.1%} had zero out-of-pocket medical payments. "
           "Spending and the probability of making a payment varied across groups. "
           "Low or zero out-of-pocket spending is compatible with effective coverage, limited need, or forgone care.")
-paragraph("Main finding", "Heading2")
-paragraph("The joint model test was inconclusive about whether the insurance association with any spending varied by income "
+story.append(Image(str(assets / "meps-adjusted-spending.png"), width=474, height=474 * 1010 / 1480))
+paragraph("Estimates adjust for age, sex and region. "
+          "Lines show 95% confidence intervals. Estimates for uninsured adults were especially uncertain in the two higher-income groups. Spending excludes insurance premiums.", "Brief note")
+paragraph("A separate test asked whether the link between insurance and paying anything out of pocket varied by income. That test was inconclusive "
           f"(survey-adjusted Wald F({test['numerator_df']}, {test['denominator_df']}) = {float(test['F']):.2f}, "
-          f"p = {float(test['p_value']):.3f}). Separately, public-only coverage had the lowest estimated dollar spending in all three income groups. Intervals were wide for uninsured adults at or above twice the poverty threshold.")
-story.append(Image(str(assets / "meps-adjusted-spending.png"), width=474, height=474 * 950 / 1480))
-paragraph("Adjusted estimates use the same adult age, sex and region distribution for each group. "
-          "Bars are 95% confidence intervals. Amounts are 2023 dollars and exclude insurance premiums.", "Brief note")
+          f"p = {float(test['p_value']):.3f}).", "Brief note")
 paragraph("Implication for policy reporting", "Heading2")
 paragraph("Pair spending measures with direct measures of delayed or forgone care before drawing conclusions about affordability. "
           "Report uncertainty and avoid ranking groups with wide intervals.")

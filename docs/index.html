@@ -12,6 +12,8 @@
   h1 { font-size: clamp(2.5rem, 7vw, 4.3rem); line-height: 1.01; letter-spacing: -.065em; margin: 0 0 16px; }
   header p { color: #3f5b6a; font-size: 1.12rem; }
   article { display: grid; grid-template-columns: 1fr 1.04fr; gap: 24px; align-items: center; margin-bottom: 22px; padding: clamp(16px, 3vw, 30px); background: #fff; border: 1px solid #cad9e0; border-radius: 16px; }
+  .featured { grid-template-columns: 1fr; gap: 12px; }
+  .featured > div { max-width: 68ch; }
   h2 { font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.16; margin: 0; }
   img { display: block; width: 100%; height: auto; border-radius: 8px; }
   a { color: #104d83; text-underline-offset: .2em; font-weight: 650; }
@@ -26,13 +28,14 @@
     <h1>Data analysis portfolio</h1>
     <p>Shaleia Thompson, M.S. · Policy research, program evaluation, and reporting</p>
   </header>
-  <article>
+  <article class="featured">
     <div><h2>Who pays out of pocket for medical care?</h2>
-      <p>A two-part survey model examines spending by insurance and income. The policy brief explains the hypothesis test, the findings, and how sensitive the dollar estimates are to model choices.</p>
+      <p>Estimated spending was lowest for adults with public coverage only. For uninsured adults in the two higher-income groups, the plausible range was wide.</p>
       <a href="assets/healthcare-policy-brief.pdf">Read the brief</a>
-      <a href="assets/meps-adjusted.csv">See estimates</a>
+      <a href="assets/meps-adjusted-spending.png">Open full-size chart</a>
+      <a href="assets/meps-adjusted.csv">Download estimates</a>
     </div>
-    <img src="assets/meps-adjusted-spending.png" alt="Adjusted annual out-of-pocket spending by coverage, grouped by family income under 2 times, 2 to under 4 times, and at least 4 times the poverty threshold. Public-only coverage has the lowest point estimate within each group. Estimates for uninsured adults have wider confidence intervals.">
+    <img src="assets/meps-adjusted-spending.png" alt="Dot plot on a shared dollar scale. Adults with public coverage only had the lowest estimated spending in each income group. Uninsured adults in the two higher-income groups have the longest confidence intervals.">
   </article>
   <article>
     <div><h2>Where should a Dallas County pilot start?</h2>

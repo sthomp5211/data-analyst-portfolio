@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where could a mobile grocery pilot start in Dallas County? | Shaleia Thompson</title>
+  <link rel="stylesheet" href="assets/portfolio.css?v=case-studies-20261214">
+</head>
+<body>
+<main class="wrap reading">
+  <nav class="breadcrumb links" aria-label="Portfolio navigation"><a href="./#dallas">Back to portfolio</a></nav>
+  <article class="brief">
+    <h1>Where could a mobile grocery pilot start in Dallas County?</h1>
+
+    <p class="lead">A tract-level map and an evaluation plan for choosing where to test a mobile grocery stop.</p>
+    <p class="finding"><strong>Main finding.</strong> The longer-distance rule identified 91 candidate tracts. A half-mile urban rule added 159 more. The 91 are a starting point for site visits, and the broader list helps include areas where even a half-mile trip may be hard.</p>
+    <section>
+      <h2>Challenge and research question</h2>
+      <p>A recent regional needs assessment identified concentrated food access barriers in southern Dallas County. A reliable mobile grocery stop could reduce the travel burden by bringing food closer. I asked where low income and long grocery distances overlap, and how much the shortlist changes when the urban cutoff moves from one mile to half a mile. <a href="https://www.texashealth.org/-/media/Project/THR/shared/Documents/PDFs/Community-Health/Community-Health-Needs-Assessments-2025/Texas-Health-Rockwall-2025-CHNA.pdf#page=38">2025 Dallas and Rockwall community health needs assessment</a>.</p>
+    </section>
+    <section>
+      <h2>Hypothesis</h2>
+      <p>I expected the half-mile rule to identify additional urban candidates, because it counts a shorter trip as a potential access barrier. The analysis describes how many more areas qualify and where they are. A separate hypothesis for a future pilot is that nearby households would report less difficulty getting groceries after launch.</p>
+    </section>
+    <section>
+      <h2>Data and preparation</h2>
+      <p>I used the USDA’s 2019 Large Retailer Access Map and a Census Bureau boundary file built on 2010 tract geography. Each shape represents a census tract. In low-income tracts, USDA identifies low access when at least 500 people or 33% of residents live beyond the distance cutoff from a supermarket, supercenter, or large grocery store. Both rules use ten miles in rural areas. <a href="https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/large-retailer-access-map-reference-guide">USDA definitions</a>.</p>
+      <p>I selected Dallas County and joined the two datasets in Python using the 11-digit tract ID. I checked for duplicate IDs, invalid shapes, and inconsistent or missing flags. All 528 USDA tracts matched a boundary. One of the 529 boundaries had no USDA record and stayed visible as missing data.</p>
+    </section>
+    <section>
+      <h2>Analysis and findings</h2>
+      <figure>
+        <a href="assets/food-access-map.html?v=case-studies-20261214"><img class="map-image" src="assets/food-access-map.png?v=grocery-access-20261214" alt="Dark blue marks 91 low-income tracts that meet the longer grocery-distance rule. Orange marks 159 additional tracts that meet the half-mile urban rule only. Light gray marks 278 outside the shortlist. White marks one tract with no USDA record."></a>
+        <figcaption>Dark blue marks places to check first. Orange shows where the shortlist grows under the half-mile rule. <a href="assets/food-access-map.html?v=case-studies-20261214">Open the interactive map</a>.</figcaption>
+      </figure>
+      <p>The 91 dark-blue tracts meet the combined low-income and low-access criteria even when the urban distance cutoff is one mile. The 159 orange tracts qualify only under the half-mile rule. For partners interested in shorter grocery trips as well, that expands the total to 250. Another 278 tracts meet neither combined rule.</p>
+    </section>
+    <section>
+      <h2>Limitations and impact on interpretation</h2>
+      <p>The store inventory is from 2019, the boundaries use 2010 tract geography, and distances are straight-line estimates. Routes, transit frequency, grocery prices, store hours, accessibility, and smaller neighborhood markets can all change the picture. A tract category describes an area and can miss households with barriers inside a gray tract. I used the colors to organize follow-up visits and left the unmatched area out of the shortlist.</p>
+    </section>
+    <section>
+      <h2>Recommendations and next steps</h2>
+      <ol>
+        <li>Visit dark-blue areas first and include orange areas where residents describe difficult trips or where transit is limited. Verify current stores, walking routes, and grocery options.</li>
+        <li>Work with a local partner to select an accessible host location and agree on hours, pricing, and a reliable service schedule.</li>
+        <li>Measure the share of households reporting difficulty getting groceries before launch and after 12 weeks. Use a comparable area where feasible and track reach, travel time, and reliability before deciding whether to expand. The evaluation is proposed.</li>
+      </ol>
+    </section>
+    <section id="materials">
+      <h2>Data, methods, and downloads</h2>
+      <div class="links">
+        <a href="assets/food-access-map.html?v=case-studies-20261214">Interactive map</a>
+        <a href="assets/food-access-dallas.csv">Tract data</a>
+        <a href="assets/food-access-counts.csv">Category counts</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/texas-food-access/evaluation-protocol.md">Pilot evaluation protocol</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/texas-food-access/build.py">Python mapping code</a>
+        <a href="https://www.census.gov/geographies/mapping-files/2019/geo/carto-boundary-file.html">Census boundaries</a>
+      </div>
+    </section>
+  </article>
+  <footer class="footer"><a href="./#dallas">Back to portfolio</a></footer>
+</main>
+</body>
+</html>

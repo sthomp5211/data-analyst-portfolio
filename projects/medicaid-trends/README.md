@@ -11,7 +11,7 @@
 | California | 14,176,618 | 11,631,146 | −18.0% |
 | New York | 7,454,133 | 6,307,493 | −15.4% |
 
-August 2026 records were preliminary in the pinned release. Policy changes, eligibility rules, state reporting practices, and the choice of baseline may influence these comparisons. Use the drill-down and read source notes before drawing conclusions. Applications and determinations may cover different people and reporting periods. Dividing one by the other does not estimate the approval rate.
+August 2026 records were preliminary in the pinned release. New York’s agency application count is zero in all 44 months. Verify reporting scope before using that state in an application-volume comparison. Policy changes, eligibility rules, state reporting practices, and the choice of baseline may influence these comparisons. Use the drill-down and read source notes before drawing conclusions. Applications and determinations may cover different people and reporting periods. Dividing one by the other does not estimate the approval rate.
 
 ![Enrollment dashboard preview](../../docs/assets/medicaid-dashboard.png)
 

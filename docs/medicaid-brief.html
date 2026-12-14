@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where did Medicaid and CHIP enrollment change most? | Shaleia Thompson</title>
+  <link rel="stylesheet" href="assets/portfolio.css?v=case-studies-20261214">
+</head>
+<body>
+<main class="wrap reading">
+  <nav class="breadcrumb links" aria-label="Portfolio navigation"><a href="./#medicaid">Back to portfolio</a></nav>
+  <article class="brief">
+    <h1>Where did Medicaid and CHIP enrollment change most?</h1>
+
+    <p class="lead">A SQL reporting pipeline and dashboard for tracking coverage, applications, and eligibility decisions across four large states.</p>
+    <p class="finding"><strong>Main finding.</strong> Enrollment was lower in every state by August 2026 than in January 2023. Texas had the largest relative decline at 34.0%, making it the first place I would review for changes in enrollment and reporting.</p>
+    <section>
+      <h2>Challenge and research question</h2>
+      <p>Program teams need consistent reporting to tell whether a change is worth investigating. State populations differ, and a single federal release can contain multiple versions of the same reporting month. I asked where enrollment changed most after putting each state on the same starting scale, and how application and eligibility volumes could help guide follow-up.</p>
+    </section>
+    <section>
+      <h2>Working hypothesis</h2>
+      <p>I expected enrollment trends to differ across states. I evaluated that expectation descriptively by comparing the percentage change from a shared baseline date and inspecting the monthly series. The project does not test a policy effect or rank program performance.</p>
+    </section>
+    <section>
+      <h2>Data and preparation</h2>
+      <p>I used the November 2026 CMS Medicaid and CHIP performance indicator release, covering Texas, Florida, California, and New York from January 2023 through August 2026. I standardized reporting dates, parsed counts while preserving the difference between blanks and zero, and kept the reporting status and footnotes. <a href="https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360">CMS dataset and definitions</a>.</p>
+      <p>I used SQL to choose one record per state and month, preferring a final report and then an updated version within the same finality level. I checked duplicate-version ties, reconciled the three reporting measures against the selected source rows, and reduced 348 source records to 176 unique state-month records with full date coverage. I indexed enrollment to each state’s January 2023 level of 100.</p>
+    </section>
+    <section>
+      <h2>Analysis and findings</h2>
+      <figure>
+        <a href="assets/medicaid-dashboard.html?v=case-studies-20261214"><img src="assets/medicaid-dashboard.png" alt="Monthly enrollment compared with a starting index of 100 for January 2023. All four states ended below 100, with Texas showing the largest relative drop."></a>
+        <figcaption>An index of 66 means a state has about two-thirds of its January 2023 enrollment. <a href="assets/medicaid-dashboard.html?v=case-studies-20261214">Explore the four dashboard views</a>.</figcaption>
+      </figure>
+      <table>
+        <thead><tr><th scope="col">State</th><th scope="col">Jan 2023</th><th scope="col">Aug 2026</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Texas</th><td>5,861,225</td><td>3,871,280</td><td>−34.0%</td></tr>
+          <tr><th scope="row">Florida</th><td>4,924,826</td><td>3,558,150</td><td>−27.8%</td></tr>
+          <tr><th scope="row">California</th><td>14,176,618</td><td>11,631,146</td><td>−18.0%</td></tr>
+          <tr><th scope="row">New York</th><td>7,454,133</td><td>6,307,493</td><td>−15.4%</td></tr>
+        </tbody>
+      </table>
+      <p>The dashboard also separates new agency applications from eligibility determinations so a reporting team can see each type of workload independently.</p>
+    </section>
+    <section>
+      <h2>Limitations and impact on interpretation</h2>
+      <p>August 2026 was preliminary in all four states, so the endpoint may change. The comparison depends on the January 2023 baseline and leaves open the effect of policy changes, renewal timing, and reporting practices. Applications and determinations can count different groups and months, which rules out using their ratio as an approval rate.</p>
+      <p>New York’s agency application field contains zero in all 44 months in this extract. I preserved those source values and flagged them for verification. Until CMS or the state clarifies the reporting scope, I would leave New York out of any cross-state application comparison and continue to report its enrollment.</p>
+    </section>
+    <section>
+      <h2>Recommendations and next steps</h2>
+      <p>Review Texas first after the latest figures are final. Compare inflection points with renewal calendars, policy changes, and state reporting notes. Check unusual workload values with the reporting team before making staffing or outreach decisions. On future refreshes, archive each release, rerun reconciliation, and document revisions before publishing.</p>
+    </section>
+    <section id="materials">
+      <h2>Data, methods, and downloads</h2>
+      <div class="links">
+        <a href="assets/medicaid-dashboard.html?v=case-studies-20261214">Interactive dashboard</a>
+        <a href="assets/medicaid-state-month.csv">Reporting data</a>
+        <a href="assets/medicaid-quality.json">Quality checks</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/medicaid-trends/reporting-protocol.md">Metric dictionary and reporting protocol</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/medicaid-trends/transform.sql">SQL transformation</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/medicaid-trends/power-bi.md">Power BI build instructions</a>
+      </div>
+    </section>
+  </article>
+  <footer class="footer"><a href="./#medicaid">Back to portfolio</a></footer>
+</main>
+</body>
+</html>

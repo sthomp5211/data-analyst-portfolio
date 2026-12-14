@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who pays out of pocket for medical care? | Shaleia Thompson</title>
+  <link rel="stylesheet" href="assets/portfolio.css?v=case-studies-20261214">
+</head>
+<body>
+<main class="wrap reading">
+  <nav class="breadcrumb links" aria-label="Portfolio navigation"><a href="./#healthcare">Back to portfolio</a></nav>
+  <article class="brief">
+    <h1>Who pays out of pocket for medical care?</h1>
+
+    <p class="lead">A survey-weighted analysis of how medical payments differ by insurance coverage and family income among U.S. adults in 2023.</p>
+    <p class="finding"><strong>Main finding.</strong> Adults with public coverage only had the lowest estimated out-of-pocket spending in all three income groups. The statistical test was inconclusive on whether the relationship between insurance and paying anything varied by income.</p>
+    <section>
+      <h2>Challenge and research question</h2>
+      <p>Health policy analysts need to identify which groups face higher medical bills and where to look for barriers to care. I asked two related questions. How does coverage relate to the chance of paying anything out of pocket, and how do estimated annual dollars differ across coverage and income groups?</p>
+    </section>
+    <section>
+      <h2>Hypothesis</h2>
+      <p>I tested whether the association between insurance and the chance of any out-of-pocket payment differed by income. The null hypothesis was that the four insurance-by-income interaction terms were jointly zero in the logistic model. I used a survey-adjusted joint test at the 5% significance level.</p>
+    </section>
+    <section>
+      <h2>Data and preparation</h2>
+      <p>I used the 2023 Medical Expenditure Panel Survey (MEPS) Household Component. This survey represents the U.S. civilian, noninstitutionalized population. I extracted the fields for payments, coverage, income, demographics, and survey design. I checked for duplicate respondent IDs and built the survey design using positive person weights, sampling strata, and clusters before restricting to adults 18 or older.</p>
+      <p>I checked for invalid codes, kept valid zero payments, and grouped coverage into any private coverage, public coverage only, and uninsured. I grouped family income relative to the federal poverty threshold into below twice, twice to below four times, and four times or more. The analytic file included 14,768 adults. No adult with a positive survey weight was omitted for an invalid analysis field.</p>
+    </section>
+    <section>
+      <h2>Analysis and findings</h2>
+      <p>An estimated 22.3% of adults paid nothing out of pocket. I used a two-part model in R to account for the zeros and the uneven distribution of positive bills. First I fit a survey-weighted logistic model for any payment, then a Gamma model for the amount among people who paid. I combined the two estimates while holding the distribution of age, sex, and region constant across groups. I repeated both steps across survey replicates to calculate 95% confidence intervals.</p>
+      <figure>
+        <a href="healthcare-chart.html"><img src="assets/meps-adjusted-spending.png?v=3236a14" alt="Nine annual spending estimates with dollar labels and 95% confidence intervals. Public-only coverage has the lowest point estimate in each income group. Uninsured adults at middle and higher incomes have the widest intervals."></a>
+        <figcaption>Dots mark adjusted annual payments. Horizontal lines show 95% confidence intervals. <a href="healthcare-chart.html">Open the larger chart</a>.</figcaption>
+      </figure>
+      <p>In the lowest income group, the estimated annual payments were $397 for adults with public coverage only, $563 for adults without insurance, and $927 for adults with private coverage. The joint interaction test gave a p-value of 0.098, above the 0.05 threshold. The dollar chart summarizes estimated spending. The test addresses the chance of any payment.</p>
+    </section>
+    <section>
+      <h2>Limitations and impact on interpretation</h2>
+      <p>The two higher-income uninsured groups had 369 and 174 respondents, respectively. Their wide intervals make a precise ranking unreliable. A different model for positive payments produced substantially higher estimates. Capping extreme payments also changed some results. The exact dollar figures depend on modeling choices.</p>
+      <p>The survey measures payments for care received and excludes premiums. Zero payments can also reflect skipped care. Annual insurance categories can hide changes in coverage during the year, and the model cannot establish that coverage caused the differences.</p>
+    </section>
+    <section>
+      <h2>Recommendations and next steps</h2>
+      <p>Pair spending estimates with measures of delayed or missed care and consider premiums when assessing affordability. Pool additional MEPS years with appropriate survey weights to improve precision for smaller groups. Check whether the patterns hold when accounting for health needs and changes in coverage.</p>
+    </section>
+    <section id="materials">
+      <h2>Data, methods, and downloads</h2>
+      <div class="links">
+        <a href="assets/healthcare-policy-brief.pdf?v=case-studies-20261214">Download the two-page policy brief</a>
+        <a href="https://meps.ahrq.gov/mepsweb/data_stats/download_data/pufs/h251/h251doc.shtml">MEPS codebook</a>
+        <a href="assets/meps-adjusted.csv">Adjusted estimates</a>
+        <a href="assets/meps-hypothesis-test.csv">Hypothesis test results</a>
+        <a href="assets/meps-calibration.csv">Group model checks</a>
+        <a href="assets/meps-sensitivity.csv">Sensitivity results</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/healthcare-affordability/analysis-protocol.md">Analysis protocol</a>
+        <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/healthcare-affordability/model.R">R model code</a>
+      </div>
+    </section>
+  </article>
+  <footer class="footer"><a href="./#healthcare">Back to portfolio</a></footer>
+</main>
+</body>
+</html>

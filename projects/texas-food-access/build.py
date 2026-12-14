@@ -102,7 +102,7 @@ def build(atlas_zip, shape_zip, out):
     )
     interactive.get_root().html.add_child(folium.Element(f"""
         <section class="map-context" aria-labelledby="map-title">
-          <a href="../#dallas">Back to the portfolio</a>
+          <nav aria-label="Portfolio navigation"><a href="../#dallas">Back to portfolio</a> · <a href="../dallas-brief.html">Read the project brief</a></nav>
           <h1 id="map-title">{escape(MAP_TITLE)}</h1>
           <p>{escape(MAP_DESCRIPTION)}</p>
           <h2>What the colors mean</h2>

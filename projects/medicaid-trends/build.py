@@ -85,7 +85,7 @@ def dashboard(data, out):
     specs = [
         ("enrollment_index", "Enrollment index (Jan 2023 = 100)"),
         ("enrollment", "Total Medicaid and CHIP enrollment"),
-        ("applications", "New applications to state Medicaid and CHIP agencies"),
+        ("applications", "New applications to state agencies"),
         ("determinations", "Eligibility determinations"),
     ]
     fig = make_subplots(rows=4, cols=1, shared_xaxes=True, vertical_spacing=0.075,
@@ -101,10 +101,40 @@ def dashboard(data, out):
     fig.update_xaxes(type="date")
     fig.add_hline(y=100, line_dash="dot", line_color="#6a7989", row=1, col=1)
     fig.update_layout(template="plotly_white", height=890,
-                      title={"text": "Medicaid and CHIP enrollment and workload<br><sup>Texas, Florida, California and New York · Jan 2023 to Aug 2026 · CMS November 2026 release</sup>", "x": 0.04},
-                      legend={"orientation": "h", "groupclick": "togglegroup", "y": 1.03},
-                      margin={"l": 62, "r": 24, "t": 132, "b": 45})
-    fig.write_html(out / "medicaid-dashboard.html", include_plotlyjs="cdn", config={"displaylogo": False, "responsive": True})
+                      legend={"orientation": "h", "groupclick": "togglegroup", "y": 1.09},
+                      margin={"l": 62, "r": 24, "t": 82, "b": 45})
+    chart = fig.to_html(full_html=False, include_plotlyjs="cdn", div_id="medicaid-series",
+                        config={"displaylogo": False, "responsive": True})
+    page = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medicaid and CHIP enrollment and workload | Shaleia Thompson</title>
+  <link rel="stylesheet" href="portfolio.css?v=case-studies-20261214">
+</head>
+<body>
+<main class="wrap">
+  <nav class="breadcrumb links" aria-label="Portfolio navigation">
+    <a href="../#medicaid">Back to portfolio</a>
+    <a href="../medicaid-brief.html">Read the project brief</a>
+  </nav>
+  <article class="brief">
+    <h1>Medicaid and CHIP enrollment and workload</h1>
+    <p class="lead">Texas, Florida, California, and New York from January 2023 to August 2026.</p>
+    <p>Use the legend to show or hide a state in all four charts. Hover or tap for monthly values. The August 2026 figures are preliminary.</p>
+    <p class="finding"><strong>Application reporting note.</strong> New York’s submitted application count is zero across this extract. Verify reporting scope before comparing New York’s application volume with other states.</p>
+    {chart}
+    <p><a href="medicaid-state-month.csv">Download the reporting data</a></p>
+  </article>
+  <footer class="footer"><a href="../#medicaid">Back to portfolio</a></footer>
+</main>
+</body>
+</html>
+"""
+    (out / "medicaid-dashboard.html").write_text(
+        "\n".join(line.rstrip() for line in page.splitlines()) + "\n", encoding="utf-8",
+    )
 
     import matplotlib
     matplotlib.use("Agg")

@@ -92,7 +92,14 @@ paragraph('Source: <link href="https://meps.ahrq.gov/data_stats/download_data_fi
 def footer(canvas, doc):
     canvas.setFont("Helvetica", 9)
     canvas.setFillColor(muted)
-    canvas.drawString(63, 32, "Health care affordability • Policy research portfolio")
+    label = "Back to portfolio"
+    canvas.setFillColor(colors.HexColor("#275b9b"))
+    canvas.drawString(63, 32, label)
+    label_end = 63 + canvas.stringWidth(label, "Helvetica", 9)
+    canvas.line(63, 30, label_end, 30)
+    canvas.linkURL("https://sthomp5211.github.io/data-analyst-portfolio/#healthcare",
+                   (63, 29, label_end, 42), relative=0)
+    canvas.setFillColor(muted)
     canvas.drawRightString(549, 32, f"{doc.page} / 2")
 
 

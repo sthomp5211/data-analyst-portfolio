@@ -24,3 +24,4 @@ Rscript projects/healthcare-affordability/model.R "$raw_dir/meps-selected.csv" "
 Rscript projects/healthcare-affordability/plot.R "$output_dir/meps-adjusted.csv" "$output_dir/meps-adjusted-spending.png"
 "$python_bin" projects/texas-food-access/build.py "$raw_dir/food.zip" "$raw_dir/tracts.zip" "$output_dir"
 "$python_bin" projects/medicaid-trends/build.py "$raw_dir/cms.csv" "$output_dir"
+"$python_bin" render-previews.py

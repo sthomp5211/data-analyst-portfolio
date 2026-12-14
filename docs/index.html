@@ -1,155 +1,64 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Data analysis portfolio · Shaleia Thompson</title>
-<style>
-  :root { color-scheme: light; font: 16px/1.55 system-ui, sans-serif; color: #163347; background: #f1f5f7; }
-  body { margin: 0; }
-  main { max-width: 1050px; margin: auto; padding: clamp(24px, 6vw, 76px) clamp(18px, 4vw, 48px); }
-  header { max-width: 800px; margin-bottom: 36px; }
-  h1 { font-size: clamp(2.5rem, 7vw, 4.3rem); line-height: 1.01; letter-spacing: -.065em; margin: 0 0 16px; }
-  header p { color: #3f5b6a; font-size: 1.12rem; }
-  article { scroll-margin-top: 16px; margin-bottom: 24px; padding: clamp(16px, 3vw, 30px); background: #fff; border: 1px solid #cad9e0; border-radius: 16px; }
-  h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.16; margin: 0; }
-  .scope { color: #405d6d; margin: .55rem 0 1.25rem; }
-  .story { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; margin: 0 0 1.25rem; }
-  dt { font-weight: 750; margin-bottom: .2rem; }
-  dd { margin: 0; }
-  .action { border-left: 4px solid #3d7a85; background: #eff6f7; padding: .75rem 1rem; }
-  figure { margin: 1.35rem auto 0; }
-  .map-preview { max-width: 720px; }
-  figcaption { color: #405d6d; font-size: .95rem; margin-top: .45rem; }
-  img { display: block; width: 100%; height: auto; border-radius: 8px; }
-  a { color: #104d83; text-underline-offset: .2em; font-weight: 650; }
-  .links { display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; }
-  .map-key { display: none; }
-  footer { color: #466171; padding: 12px 0; }
-  @media (max-width: 640px) {
-    .story { grid-template-columns: 1fr; }
-    .map-key { display: block; }
-    .map-key ul { padding-left: 1.2rem; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Analysis Portfolio | Shaleia Thompson</title>
+  <link rel="stylesheet" href="assets/portfolio.css?v=case-studies-20261214">
 </head>
 <body>
-<main>
-  <header>
-    <h1>Data analysis portfolio</h1>
-    <p>Shaleia Thompson, M.S. · Policy research, program evaluation, and reporting</p>
-    <nav class="links" aria-label="Portfolio projects">
-      <a href="#healthcare">Health care spending</a>
-      <a href="#dallas">Dallas grocery access</a>
-      <a href="#medicaid">Medicaid and CHIP</a>
-    </nav>
+<main class="wrap">
+  <header class="masthead">
+    <p class="name">Shaleia Thompson, M.S.</p>
+    <h1>Data Analysis Portfolio</h1>
+    <p class="lead">Three projects using public data to investigate health care costs, plan a grocery access pilot, and track changes in public insurance enrollment.</p>
   </header>
 
-  <article id="healthcare" aria-labelledby="healthcare-title">
-    <h2 id="healthcare-title">How does out-of-pocket medical spending differ by insurance and income?</h2>
-    <p class="scope">U.S. adults in the 2023 Medical Expenditure Panel Survey · Survey-weighted modeling in R</p>
-    <dl class="story">
-      <div>
-        <dt>What we wanted to find out</dt>
-        <dd>Does the link between insurance coverage and having any out-of-pocket costs for medical care vary by income? The analysis also estimates how many dollars adults paid over the year, including adults who paid zero.</dd>
-      </div>
-      <div>
-        <dt>What the data showed</dt>
-        <dd>Adults with public coverage only had the lowest estimated spending in all three income groups. The test was inconclusive on whether the link between coverage and making any payment varied by income.</dd>
-      </div>
-      <div>
-        <dt>What we still don’t know</dt>
-        <dd>The estimates for uninsured adults in the two higher-income bands have wide ranges. Zero spending can reflect going without care. The model leaves out premiums and can’t determine whether coverage caused the differences.</dd>
-      </div>
-      <div class="action">
-        <dt>Recommended next step</dt>
-        <dd>Pair spending with a measure of delayed or skipped care before drawing conclusions about affordability. Combine survey years to get more precise estimates for smaller groups.</dd>
-      </div>
-    </dl>
-    <div class="links">
-      <a href="assets/healthcare-policy-brief.pdf?v=3236a14">Read the policy brief</a>
-      <a href="assets/meps-adjusted-spending.png?v=3236a14">Open full-size chart</a>
-      <a href="assets/meps-adjusted.csv">Download estimates</a>
+  <article class="project" id="healthcare" aria-labelledby="healthcare-title">
+    <div class="project-copy">
+      <h2 id="healthcare-title">Who pays out of pocket for medical care?</h2>
+      <p>Medical bills can strain household budgets, and the burden can vary by coverage and income. I used a national health expenditure survey and statistical models in R to estimate who paid for care and how much they spent.</p>
+      <nav class="links" aria-label="Medical spending project links">
+        <a class="button" href="healthcare-brief.html">Read the brief</a>
+        <a href="healthcare-chart.html">View the chart</a>
+        <a href="healthcare-brief.html#materials">Data and code</a>
+      </nav>
     </div>
-    <figure>
-      <img src="assets/meps-adjusted-spending.png?v=3236a14" alt="Estimated annual spending by coverage and income, with dollar labels above each dot. Public-only coverage has the lowest estimate in each income group. The ranges are especially wide for uninsured adults at middle and higher incomes.">
-    </figure>
+    <a class="preview" href="healthcare-chart.html" aria-label="View the full medical spending chart">
+      <img src="assets/healthcare-preview.png?v=case-studies-20261214" width="1008" height="630" alt="Estimated spending among adults below twice the poverty threshold was $397 with public coverage only, $563 without insurance, and $927 with private coverage.">
+    </a>
   </article>
 
-  <article id="dallas" aria-labelledby="dallas-title">
-    <h2 id="dallas-title">Where in Dallas County should a mobile grocery pilot look first?</h2>
-    <p class="scope">529 census tracts · 2019 USDA grocery access data mapped to Census tract boundaries</p>
-    <dl class="story">
-      <div>
-        <dt>What we wanted to find out</dt>
-        <dd>Where do low incomes and long grocery distances overlap? Each shape is a census tract, a small area defined by the Census Bureau. In low-income tracts, USDA checks whether at least 500 people or 33% of residents live farther than a set distance from a supermarket, supercenter, or large grocery store.</dd>
-      </div>
-      <div>
-        <dt>What the data showed</dt>
-        <dd>The blue areas are 91 low-income tracts that qualify under the longer distance rule, over 1 mile in urban areas or 10 miles in rural areas. Using over half a mile in urban areas brings 159 more tracts into view, shown in orange. The rural rule stays at 10 miles.</dd>
-      </div>
-      <div>
-        <dt>What we still don’t know</dt>
-        <dd>The map uses 2019 stores and straight-line distances. Store openings and closures, bus routes, prices, and travel barriers can change where a mobile stop would help most. One tract has no matching USDA record.</dd>
-      </div>
-      <div class="action">
-        <dt>Recommended next step</dt>
-        <dd>Start site visits in the blue areas because substantial grocery distances show up even under the longer rule. Include orange areas where residents report barriers or transit is limited. Check current stores and travel routes, talk with residents, and look for an accessible host site before selecting a stop. Measure reported grocery difficulty before launch and after 12 weeks.</dd>
-      </div>
-    </dl>
-    <div class="links">
-      <a href="assets/food-access-map.html?v=grocery-access-20261214">Explore the interactive map</a>
-      <a href="assets/food-access-map.png?v=grocery-access-20261214">Open full-size map</a>
-      <a href="assets/food-access-dallas.csv">Download tract data</a>
-      <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/texas-food-access/evaluation-protocol.md">Read the pilot evaluation plan</a>
+  <article class="project" id="dallas" aria-labelledby="dallas-title">
+    <div class="project-copy">
+      <h2 id="dallas-title">Where could a mobile grocery pilot start in Dallas County?</h2>
+      <p>Some Dallas County residents face long trips for groceries. A mobile grocery stop could bring food closer to home. I combined USDA grocery access data with census tract boundaries to identify where local partners could look first.</p>
+      <nav class="links" aria-label="Dallas grocery project links">
+        <a class="button" href="dallas-brief.html">Read the brief</a>
+        <a href="assets/food-access-map.html?v=case-studies-20261214">Explore the map</a>
+        <a href="dallas-brief.html#materials">Data and pilot plan</a>
+      </nav>
     </div>
-    <figure class="map-preview">
-      <img src="assets/food-access-map.png?v=grocery-access-20261214" alt="Map of Dallas County tracts. Dark blue shows 91 low-income tracts that qualify using the longer distance rule. Orange shows 159 that qualify only with the half-mile urban rule. Light gray shows 278 outside the shortlist. One white tract lacks USDA data.">
-      <figcaption>Use the interactive map to see nearby streets and look up individual tracts.</figcaption>
-    </figure>
-    <div class="map-key">
-      <strong>Map colors</strong>
-      <ul>
-        <li><strong>Dark blue</strong> · 91 low-income tracts qualify using the longer grocery distance rule.</li>
-        <li><strong>Orange</strong> · 159 more qualify using the urban half-mile rule.</li>
-        <li><strong>Light gray</strong> · 278 tracts are outside the shortlist under both rules.</li>
-        <li><strong>White</strong> · One tract has no matching USDA data.</li>
-      </ul>
-    </div>
+    <a class="preview" href="assets/food-access-map.html?v=case-studies-20261214" aria-label="Explore the Dallas County grocery access map">
+      <img src="assets/grocery-preview.png?v=case-studies-20261214" width="1008" height="630" alt="Dallas County census tract map. There are 91 candidate tracts under the longer grocery distance rule and 159 additional tracts under the urban half-mile rule.">
+    </a>
   </article>
 
-  <article id="medicaid" aria-labelledby="medicaid-title">
-    <h2 id="medicaid-title">How did Medicaid and CHIP enrollment change across four states?</h2>
-    <p class="scope">Texas, Florida, California, and New York · January 2023–August 2026 · CMS monthly reporting</p>
-    <dl class="story">
-      <div>
-        <dt>What we wanted to find out</dt>
-        <dd>Where did enrollment move most relative to each state’s January 2023 level? The dashboard also tracks application volume and eligibility decisions to help reporting teams see where to investigate workload changes.</dd>
-      </div>
-      <div>
-        <dt>What the data showed</dt>
-        <dd>Enrollment was lower in all four states by August 2026. Texas had the largest relative decline of the four, about 34%, and New York had the smallest, about 15%.</dd>
-      </div>
-      <div>
-        <dt>What we still don’t know</dt>
-        <dd>August 2026 figures are preliminary. The totals can’t explain what caused enrollment to fall. Applications and eligibility decisions can involve different people or months, so these counts can’t give an approval rate.</dd>
-      </div>
-      <div class="action">
-        <dt>Recommended next step</dt>
-        <dd>Start with Texas for a closer review. Verify the latest figures once finalized and check changes against renewal schedules, policy timelines, and state reporting notes before drawing conclusions about staffing or outreach needs.</dd>
-      </div>
-    </dl>
-    <div class="links">
-      <a href="assets/medicaid-dashboard.html">Explore the dashboard</a>
-      <a href="assets/medicaid-quality.json">Read the quality checks</a>
-      <a href="https://github.com/sthomp5211/data-analyst-portfolio/blob/main/projects/medicaid-trends/reporting-protocol.md">Read the metric definitions</a>
+  <article class="project" id="medicaid" aria-labelledby="medicaid-title">
+    <div class="project-copy">
+      <h2 id="medicaid-title">Where did Medicaid and CHIP enrollment change most?</h2>
+      <p>Teams tracking public insurance enrollment need to see where enrollment is shifting and whether application workloads are changing. I cleaned and reconciled monthly federal reports with Python and SQL, then built a dashboard comparing Texas, Florida, California, and New York.</p>
+      <nav class="links" aria-label="Medicaid and CHIP project links">
+        <a class="button" href="medicaid-brief.html">Read the brief</a>
+        <a href="assets/medicaid-dashboard.html?v=case-studies-20261214">Explore the dashboard</a>
+        <a href="medicaid-brief.html#materials">Data and SQL</a>
+      </nav>
     </div>
-    <figure>
-      <img src="assets/medicaid-dashboard.png" alt="Monthly enrollment relative to January 2023 in four states. By August 2026, each state had lower enrollment than at baseline, with the largest relative decline in Texas.">
-    </figure>
+    <a class="preview" href="assets/medicaid-dashboard.html?v=case-studies-20261214" aria-label="Explore the Medicaid and CHIP dashboard">
+      <img src="assets/medicaid-preview.png?v=case-studies-20261214" width="1008" height="630" alt="Enrollment trends indexed to January 2023. Texas ended furthest below its starting level among the four states.">
+    </a>
   </article>
-
-  <footer>Public datasets from AHRQ, USDA, the U.S. Census Bureau, and CMS. <a href="https://github.com/sthomp5211/data-analyst-portfolio">View the source code and methods</a>.</footer>
+  <footer class="footer"><a href="https://github.com/sthomp5211/data-analyst-portfolio">View the GitHub repository</a></footer>
 </main>
 </body>
 </html>
